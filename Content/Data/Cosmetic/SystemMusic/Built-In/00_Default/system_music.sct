@@ -1,0 +1,21 @@
+@SCT_VERSION  2
+@TYPE         SystemMusic
+
+@ID           default_00
+@NAME         SATURN
+
+@AUTHOR       yasu3d
+@DESCRIPTION  The default System Music for SATURN.
+@RARITY       0
+
+@ARTIST            sega73, agethacore, nearocker, syuenn
+@ATTRACT_DURATION  11368
+@ATTRACT_TEMPO     190
+
+@ATTRACT          audio/attract.wav
+@SELECT           audio/select.wav
+@RESULT           audio/result.wav
+@STAGE_UP_SELECT  audio/stage_up_select.wav
+@STAGE_UP_SECRET  audio/stage_up_secret.wav
+@MY_ROOM          audio/my_room.wav
+@SEE_YOU          audio/see_you.wav

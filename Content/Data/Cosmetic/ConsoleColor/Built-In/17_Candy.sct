@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_17
+@NAME  CANDY
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFFFBFCF
+@COLOR_B  FFFF889F
+@COLOR_C  FFB3F1F0
+@LED_A    FFD3A2A9
+@LED_B    FFCC8D97
+@LED_C    FF8F8888

@@ -1,0 +1,949 @@
+@SCT_VERSION  2
+@TYPE         Locale
+
+@ID    en-US
+@NAME  ENGLISH (US)
+
+@STRINGS
+# BUTTONS
+    button_agree           AGREE
+    button_disagree        DISAGREE
+    button_start           START
+    button_license         LICENSE
+    button_guest           GUEST
+    button_selectprofile   SELECT\nPROFILE
+    button_new             NEW
+    button_accesscode      ACCESS\nCODE
+    button_linkprofile     LINK\nPROFILE
+    button_ok              OK
+    button_skip            SKIP
+    button_yes             YES
+    button_no              NO
+    button_back            BACK
+    button_diff            DIFF
+    button_folder          FOLDER
+    button_sort            SORT
+    button_favorite        FAVORITE
+    button_options         OPTIONS
+    button_default         DEFAULT
+    button_revert          REVERT
+    button_return          RETURN
+    button_space           SPACE
+    button_delete          DELETE
+    button_uppercase       UPPER\nCASE
+    button_lowercase       LOWER\nCASE
+    button_numberssymbols  NUMBERS\nSYMBOLS
+    button_confirm         CONFIRM
+    button_enter           ENTER
+    button_details         DETAILS
+    button_exit            EXIT
+    button_timescale       TIME\nSCALE
+    button_mydata          MY DATA
+
+# START
+    start_status_verifying_data  VERIFYING DATA...
+    start_status_starting        STARTING...
+    
+    start_status_io_server_initializing     INITIALIZING I/O SERVER...
+    start_status_io_server_connect_success  SUCCESS: CONNECTED TO I/O SERVER.
+    start_status_io_server_connect_error    ERROR: COULD NOT CONNECT TO I/O SERVER.
+    
+    start_status_io_server_hardware_status       INPUT: $1 | COLOR: $2
+    start_status_io_server_hardware_status_ok    OK
+    start_status_io_server_hardware_status_fail  FAIL
+
+    start_credits_development_main        DEVELOPMENT & DESIGN
+    start_credits_development_additional  ADDITIONAL DEVELOPMENT
+    start_credits_sound                   SOUND
+    start_credits_music                   MUSIC
+    start_credits_navigator_artwork       NAVIGATOR ARTWORK
+    start_credits_navigator_voice         NAVIGATOR VOICE
+
+# TERMS OF USE
+    terms_of_use_title    Terms of Use
+    terms_of_use_missing  NO TERMS FOUND
+
+# TEST MENU
+    testmenu_common_exit          EXIT
+    testmenu_common_exiting       EXITING...
+    testmenu_common_running       RUNNING...
+    testmenu_common_deleting      DELETING...
+    testmenu_common_loading       LOADING...
+    testmenu_common_areyousure    ARE YOU SURE?
+    testmenu_common_auto          AUTO
+    testmenu_common_infinite      INFINITE
+    testmenu_common_reset         RESET TO DEFAULT
+    testmenu_common_resetting     RESETTING...
+    testmenu_common_on            ON
+    testmenu_common_off           OFF
+    testmenu_common_yes           YES
+    testmenu_common_no            NO
+    testmenu_common_reloadconfig  RELOAD CONFIG FROM DISK
+    
+    testmenu_inputhint_select       PRESS SERVICE BUTTON TO MOVE\nPRESS TEST BUTTON TO SELECT
+    testmenu_inputhint_adjustvalue  PRESS SERVICE BUTTON TO ADJUST VALUE\nPRESS TEST BUTTON TO CONFIRM
+    testmenu_inputhint_button       PRESS SERVICE BUTTON TO CANCEL\nPRESS TEST BUTTON TO CONFIRM
+    testmenu_inputhint_toggle       PRESS SERVICE BUTTON TO EXIT\nPRESS TEST BUTTON TO EXIT
+    testmenu_inputhint_inputtest    PRESS TEST AND SERVICE TO RETURN
+    testmenu_inputhint_import       PRESS TEST BUTTON TO EXIT
+
+    testmenu_button_test        TEST BUTTON
+    testmenu_button_service     SERVICE BUTTON
+    testmenu_button_volumeup    VOLUME (UP)
+    testmenu_button_volumedown  VOLUME (DOWN)
+
+    testmenu_root_title     SYSTEM TEST MENU
+    testmenu_root_version   VERSION
+    testmenu_root_exitgame  EXIT GAME
+    testmenu_root_exitmenu  EXIT TEST MENU
+
+    testmenu_hardwaretest        H/W TEST
+    testmenu_hardwaretest_title  HARDWARE TEST
+    
+    testmenu_hardwaretest_inputtest           TEST INPUT
+    testmenu_hardwaretest_inputtest_title     INPUT TEST
+    testmenu_hardwaretest_inputtest_server    I/O SERVER: $1
+    testmenu_hardwaretest_inputtest_noserver  NO I/O SERVER
+    
+    testmenu_hardwaretest_ledtest                       TEST LEDS
+    testmenu_hardwaretest_ledtest_title                 LED TEST
+    testmenu_hardwaretest_ledtest_header_ledcontrols    <LED CONTROLS>
+    testmenu_hardwaretest_ledtest_header_ledvisualizer  <LED VISUALIZER>
+    testmenu_hardwaretest_ledtest_color                 COLOR
+    testmenu_hardwaretest_ledtest_color_red             RED
+    testmenu_hardwaretest_ledtest_color_green           GREEN
+    testmenu_hardwaretest_ledtest_color_blue            BLUE
+    testmenu_hardwaretest_ledtest_color_cyan            CYAN
+    testmenu_hardwaretest_ledtest_color_yellow          YELLOW
+    testmenu_hardwaretest_ledtest_color_magenta         MAGENTA
+    testmenu_hardwaretest_ledtest_color_white           WHITE
+    testmenu_hardwaretest_ledtest_color_gray            GRAY
+    testmenu_hardwaretest_ledtest_color_rainbow_flat    RAINBOW (FLAT)
+    testmenu_hardwaretest_ledtest_color_rainbow_radial  RAINBOW (RADIAL)
+    testmenu_hardwaretest_ledtest_color_rainbow_conic   RAINBOW (CONIC)
+    testmenu_hardwaretest_ledtest_type                  TYPE
+    testmenu_hardwaretest_ledtest_type_off              OFF
+    testmenu_hardwaretest_ledtest_type_flat             FLAT
+    testmenu_hardwaretest_ledtest_type_row              ROW
+    testmenu_hardwaretest_ledtest_type_column           COLUMN
+    testmenu_hardwaretest_ledtest_type_individual       INDIVIDUAL
+    testmenu_hardwaretest_ledtest_step                  STEP
+    testmenu_hardwaretest_ledtest_toggleonoff           TOGGLE ON/OFF
+
+    testmenu_hardwaretest_displaytest                 TEST DISPLAY
+
+    testmenu_hardwareconfig                          H/W CONFIG
+    testmenu_hardwareconfig_title                    HARDWARE CONFIG
+    testmenu_hardwareconfig_header_viewportsettings  <VIEWPORT SETTINGS>
+    testmenu_hardwareconfig_header_displaysettings   <DISPLAY SETTINGS>
+    testmenu_hardwareconfig_header_audio             <AUDIO SETTINGS>
+    testmenu_hardwareconfig_viewportoffset_x         VIEWPORT OFFSET (X)
+    testmenu_hardwareconfig_viewportoffset_y         VIEWPORT OFFSET (Y)
+    testmenu_hardwareconfig_viewportscale            VIEWPORT SCALE
+    testmenu_hardwareconfig_resolution               RESOLUTION
+    testmenu_hardwareconfig_refreshrate              REFRESH RATE
+    testmenu_hardwareconfig_fullscreen               FULLSCREEN
+    testmenu_hardwareconfig_fullscreen_window        WINDOW
+    testmenu_hardwareconfig_antialiasing             ANTI-ALIASING
+    testmenu_hardwareconfig_antialiasing_taa         TAA
+    testmenu_hardwareconfig_quadraphonic_audio       QUADRAPHONIC AUDIO
+    
+    testmenu_softwareconfig                        S/W CONFIG
+    testmenu_softwareconfig_title                  SOFTWARE CONFIG
+    testmenu_softwareconfig_header_language        <LANGUAGE>
+    testmenu_softwareconfig_header_session         <SESSION>
+    testmenu_softwareconfig_header_other           <OTHER>
+    testmenu_softwareconfig_locale                 LOCALE
+    testmenu_softwareconfig_timer_title            TIMER CONFIG
+    testmenu_softwareconfig_timer_profile          PROFILE SELECT TIMER
+    testmenu_softwareconfig_timer_name             NAME SELECT TIMER
+    testmenu_softwareconfig_timer_mode             MODE SELECT TIMER
+    testmenu_softwareconfig_timer_song             SONG SELECT TIMER
+    testmenu_softwareconfig_timer_finalcheck       FINAL CHECK TIMER
+    testmenu_softwareconfig_timer_result           RESULT TIMER
+    testmenu_softwareconfig_timer_settings         SETTINGS TIMER
+    testmenu_softwareconfig_timer_myroom           MY ROOM TIMER
+    testmenu_softwareconfig_event_mode             EVENT MODE
+    testmenu_softwareconfig_public_profiles        PUBLIC PROFILES
+    testmenu_softwareconfig_songs_per_set          SONGS PER SET
+    testmenu_softwareconfig_seconds_per_set        SECONDS PER SET
+    testmenu_softwareconfig_sets_per_session       SETS PER SESSION
+    testmenu_softwareconfig_judge_engine           JUDGE ENGINE
+    testmenu_softwareconfig_judge_engine_saturn    SATURN
+    testmenu_softwareconfig_judge_engine_original  ORIGINAL
+    
+    testmenu_managedata                                    MANAGE DATA
+    testmenu_managedata_title_locale                       MANAGE LOCALES
+    testmenu_managedata_title_profile                      MANAGE PROFILES
+    testmenu_managedata_title_music_music                  MANAGE MUSIC
+    testmenu_managedata_title_music_stageup                MANAGE STAGE UP
+    testmenu_managedata_title_cosmetic_title               MANAGE TITLES
+    testmenu_managedata_title_cosmetic_icon                MANAGE ICONS
+    testmenu_managedata_title_cosmetic_plate               MANAGE PLATES
+    testmenu_managedata_title_cosmetic_emblem              MANAGE EMBLEMS
+    testmenu_managedata_title_cosmetic_navigator           MANAGE NAVIGATORS
+    testmenu_managedata_title_cosmetic_notesound           MANAGE NOTE SOUNDS
+    testmenu_managedata_title_cosmetic_systemsound         MANAGE SYSTEM SOUNDS
+    testmenu_managedata_title_cosmetic_systemmusic         MANAGE SYSTEM MUSIC
+    testmenu_managedata_title_cosmetic_consolecolor        MANAGE CONSOLE COLORS
+    testmenu_managedata_title_cosmetic_judgementlinecolor  MANAGE JUDGEMENT LINE COLORS
+    testmenu_managedata_header_machinedata                 <MACHINE DATA>
+    testmenu_managedata_header_musicdata                   <MUSIC DATA>
+    testmenu_managedata_header_cosmeticdata                <COSMETIC DATA>
+    testmenu_managedata_machinedata_locale                 LOCALE
+    testmenu_managedata_machinedata_profile                PROFILE
+    testmenu_managedata_musicdata_music                    MUSIC
+    testmenu_managedata_musicdata_stageup                  STAGE UP
+    testmenu_managedata_cosmeticdata_navigator             NAVIGATOR
+    testmenu_managedata_cosmeticdata_title                 TITLE
+    testmenu_managedata_cosmeticdata_icon                  ICON
+    testmenu_managedata_cosmeticdata_plate                 PLATE
+    testmenu_managedata_cosmeticdata_emblem                EMBLEM
+    testmenu_managedata_cosmeticdata_notesound             NOTE SOUND
+    testmenu_managedata_cosmeticdata_systemsound           SYSTEM SOUND
+    testmenu_managedata_cosmeticdata_systemmusic           SYSTEM MUSIC
+    testmenu_managedata_cosmeticdata_consolecolor          CONSOLE COLOR
+    testmenu_managedata_cosmeticdata_judgementlinecolor    JUDGEMENT LINE COLOR
+    testmenu_managedata_deleted                            [DELETED]
+    testmenu_managedata_item                               MANAGE CONTENT ITEM
+    testmenu_managedata_item_delete                        DELETE ITEM
+    testmenu_managedata_profile                            MANAGE PROFILE
+    testmenu_managedata_profile_delete                     DELETE PROFILE
+    testmenu_managedata_profile_unlink                     UN-LINK CARD ID
+    testmenu_managedata_profile_unlink_pressed             UN-LINKING...
+    testmenu_managedata_profile_cardid                     CARD ID
+    testmenu_managedata_profile_lastlogin                  LAST LOGIN
+    testmenu_managedata_entry                              MANAGE ENTRY
+    testmenu_managedata_entry_delete                       DELETE ENTRY
+    testmenu_managedata_entry_demoplay                     DEMO PLAY
+    testmenu_managedata_entry_title                        TITLE
+    testmenu_managedata_entry_artist                       ARTIST
+    testmenu_managedata_entry_difficulty                   DIFFICULTY
+    testmenu_managedata_entry_level                        LEVEL
+    testmenu_managedata_entry_notesdesigner                NOTES DESIGNER
+
+    testmenu_importdata                            IMPORT DATA
+    testmenu_importdata_explanation                </mspace>IMPORT NEW DATA INTO SATURN BY INSERTING\nA REMOVABLE STORAGE MEDIUM. (USB STICK, ETC.)\n\nPLEASE SEE THE MANUAL FOR DETAILS
+    testmenu_importdata_status_waiting             WAITING FOR STORAGE MEDIUM...
+    testmenu_importdata_status_error_no_drive      ERROR: NO DRIVE WAS INSERTED. PLEASE TRY AGAIN.
+    testmenu_importdata_status_error_no_folder     ERROR: NO SATURN_IMPORT FOLDER FOUND.
+    testmenu_importdata_status_error_no_data       ERROR: NO VALID DATA FOUND.
+    testmenu_importdata_status_success             <color=#00EE00>SUCCESS: SATURN_IMPORT FOLDER FOUND.</color>
+    testmenu_importdata_status_creating_databases  CREATING DATABASES...
+    testmenu_importdata_status_options             IMPORT OPTIONS
+    testmenu_importdata_status_scanning            SCANNING...
+    testmenu_importdata_status_copying             COPYING...
+    testmenu_importdata_status_finished            FINISHED!
+    
+    testmenu_importdata_options_select_all    SELECT ALL
+    testmenu_importdata_options_deselect_all  DESELECT ALL
+    
+    testmenu_importdata_machine_led                  IMPORT LEDS
+    testmenu_importdata_machine_locale               IMPORT LOCALE
+    testmenu_importdata_machine_profile              IMPORT PROFILE
+    testmenu_importdata_music_music                  IMPORT MUSIC
+    testmenu_importdata_music_stageup                IMPORT STAGE UP
+    testmenu_importdata_cosmetic_title               IMPORT TITLE
+    testmenu_importdata_cosmetic_icon                IMPORT ICON
+    testmenu_importdata_cosmetic_plate               IMPORT PLATE
+    testmenu_importdata_cosmetic_emblem              IMPORT EMBLEM
+    testmenu_importdata_cosmetic_navigator           IMPORT NAVIGATOR
+    testmenu_importdata_cosmetic_notesound           IMPORT NOTE SOUND
+    testmenu_importdata_cosmetic_systemsound         IMPORT SYSTEM SOUND
+    testmenu_importdata_cosmetic_systemmusic         IMPORT SYSTEM MUSIC
+    testmenu_importdata_cosmetic_consolecolor        IMPORT CONSOLE COLOR
+    testmenu_importdata_cosmetic_judgementlinecolor  IMPORT JUDGEMENT LINE
+    testmenu_importdata_run_import                   RUN IMPORT
+
+# ATTRACT
+    attract_title                       Touch the <color=#ED00A2>glowing area</color> to get started!
+    attract_version                     Ver.
+    attract_event_mode                  EVENT MODE\nData will not be saved.
+    attract_license_title               Licenses
+    attract_license_firstparty_missing  NO FIRST PARTY LICENSE FOUND
+    attract_license_thirdparty_missing  NO THIRD PARTY LICENSE FOUND
+    attract_info_additional_copyright   ADDITIONAL COPYRIGHT
+    attract_info_caution_reading        CAUTION
+    attract_info_caution_message        If you experience any pain or discomfort while playing,\nplease stop immediately and consult a doctor.\nAdditionally, please avoid any actions that could lead to\nunexpected injuries or malfunctions.\n\nSATURN IS NOT INTENDED FOR PUBLIC USE IN ARCADES.\n\nIN NO EVENT SHALL THE AUTHORS BE HELD LIABLE FOR\nANY CLAIMS OR DAMAGES ARISING FROM, OR OUT OF\nIMPROPER OPERATION.
+    attract_animation_message_1         RHYTHM AND SOUND...
+    attract_animation_message_2         ...COMING FULL CIRCLE
+    
+# WELCOME
+    welcome_login_scan_card             Please scan your card if a reader is available.
+    welcome_login_scan_card_des         Hold your card on the reader until it's recognized.\nIf you don't have a card, you can play as a guest.
+    welcome_login_scan_card_des_public  Hold your card on the reader until it's recognized.\nIf you don't have a card, you can manually select\na profile or play as a guest.
+    welcome_login_scan_ok               SCAN OK!
+    welcome_login_scan_complete         Scan complete
+    welcome_login_access_code           ACCESS CODE:
+    welcome_login_welcome_to_saturn     Welcome to the world of SATURN!
+    
+    welcome_login_card_error     Card Scan Error.\nPlease confirm card validity and try again.
+    welcome_profile_new_confirm  "$1"\nContinue with this name?
+    welcome_profile_link         LINK PROFILE
+    welcome_profile_link_des     Choose a profile to link a card to.\nEach profile saves its own\nscores and settings.
+    welcome_profile_select       SELECT PROFILE
+    welcome_profile_select_des   Choose a profile to play as.\nEach profile saves its own\nscores and settings.
+    welcome_greet_new_tutorial   Play the tutorial?
+
+# MODE SELECT
+    mode_input_explanation         In SATURN, you navigate menus by\ntouching and sliding on the controller.\n<color=#E7006B>Use the glowing areas to\nmake and confirm your selection.</color>
+    mode_input_hint                Select a mode by\nsliding your hand\naround the glowing\nareas.
+    mode_singleplayer              SINGLEPLAYER
+    mode_singleplayer_des          Play songs of your\nchoice in single\nplayer mode.
+    mode_multiplayer               MULTIPLAYER
+    mode_multiplayer_des           Play with friends\nin either VS or CO-OP\nmultiplayer.
+    mode_singleplayerfreetime      SINGLEPLAYER\n(FREE TIME)
+    mode_singleplayerfreetime_des  Play as many songs\nas you want within\nthe time limit.
+    mode_stageup                   STAGE UP
+    mode_stageup_des               Test your own\nskill level.
+    mode_stageup_caution           In STAGE UP mode,\nyour session ends\nonce LIFE runs out.\nContinue?
+    mode_myroom                    MY ROOM
+    mode_myroom_des                Choose Cosmetics\nand change your\nName.
+    mode_exit_warning              Exiting ends the current session.\nAchieved scores will be saved.\n\nAre you sure you want to <color=#F000A4>EXIT</color>?
+    mode_exit_warning_guest        Exiting ends the current session.\n\nAre you sure you want to <color=#F000A4>EXIT</color>?
+
+# SESSION TIMER
+    session_timer_time TIME
+
+# FOLDER SELECT / SONG SELECT
+    select_song_sort_title                SORT
+    select_folder_sort                    SORT FOLDERS
+    select_folder_sort_menu_des           Sort Folders by\nselecting an Item.
+    select_song_sort                      SORT SONGS
+    select_song_sort_menu_des             Sort songs by\nselecting an Item.
+    select_folder_sort_default            DEFAULT
+    select_folder_sort_default_des        Group songs by their default order.
+    select_folder_sort_genre              GENRE
+    select_folder_sort_genre_des          Group songs by their GENRE.
+    select_folder_sort_level              LEVEL
+    select_folder_sort_level_des          Group songs by their LEVEL.
+    select_folder_sort_version            VERSION
+    select_folder_sort_version_des        Group songs by their GAME VERSION.
+    select_folder_sort_title              TITLE
+    select_folder_sort_title_des          Group songs by their TITLE.
+    select_folder_sort_artist             ARTIST
+    select_folder_sort_artist_des         Group songs by their ARTIST.
+    select_folder_sort_notesdesigner      NOTES DESIGNER
+    select_folder_sort_notesdesigner_des  Group songs by their NOTES DESIGNER.
+    select_folder_sort_cleartype          CLEAR TYPE
+    select_folder_sort_cleartype_des      Group songs by the achieved CLEAR TYPE.
+    select_folder_sort_all                ALL
+    select_folder_sort_all_des            Group all songs into one folder.
+    select_song_sort_default              DEFAULT
+    select_song_sort_default_des          Order songs by their default order.
+    select_song_sort_level                LEVEL
+    select_song_sort_level_des            Order songs by their LEVEL.
+    select_song_sort_score                SCORE
+    select_song_sort_score_des            Order songs by the achieved SCORE.
+    select_song_sort_cleartype            CLEAR TYPE
+    select_song_sort_cleartype_des        Order songs by the achieved CLEAR TYPE.
+    select_song_sort_title                TITLE
+    select_song_sort_title_des            Order songs by their TITLE.
+    select_song_sort_artist               ARTIST
+    select_song_sort_artist_des           Order songs by their ARTIST.
+    select_song_sort_notesdesigner        NOTES DESIGNER
+    select_song_sort_notesdesigner_des    Order songs by their NOTES DESIGNER.
+    select_song_sort_tempo                TEMPO
+    select_song_sort_tempo_des            Order songs by their TEMPO.
+
+    select_exit_warning        Exiting ends the current set.\nAchieved scores will be saved.\n\nAre you sure you want to <color=#F000A4>EXIT</color>?
+    select_exit_warning_guest  Exiting ends the current session.\n\nAre you sure you want to <color=#F000A4>EXIT</color>?
+    
+    select_folder_label_level                   Lv.
+    select_folder_nochart                       NO CHART
+    select_folder_title_row_a                   あ ROW
+    select_folder_label_row_a                   <size=1.2em>あ<size=0.5em>ROW
+    select_folder_title_row_ka                  か ROW
+    select_folder_label_row_ka                  <size=1.2em>か<size=0.5em>ROW
+    select_folder_title_row_sa                  さ ROW
+    select_folder_label_row_sa                  <size=1.2em>さ<size=0.5em>ROW
+    select_folder_title_row_ta                  た ROW
+    select_folder_label_row_ta                  <size=1.2em>た<size=0.5em>ROW
+    select_folder_title_row_na                  な ROW
+    select_folder_label_row_na                  <size=1.2em>な<size=0.5em>ROW
+    select_folder_title_row_ha                  は ROW
+    select_folder_label_row_ha                  <size=1.2em>は<size=0.5em>ROW
+    select_folder_title_row_ma                  ま ROW
+    select_folder_label_row_ma                  <size=1.2em>ま<size=0.5em>ROW
+    select_folder_title_row_ya                  や ROW
+    select_folder_label_row_ya                  <size=1.2em>や<size=0.5em>ROW
+    select_folder_title_row_ra                  ら ROW
+    select_folder_label_row_ra                  <size=1.2em>ら<size=0.5em>ROW
+    select_folder_title_row_wa                  わ ROW
+    select_folder_label_row_wa                  <size=1.2em>わ<size=0.5em>ROW
+    select_folder_title_symbol                  SYMBOL
+    select_folder_label_symbol                  #
+    select_folder_title_range_a_d               A〜D
+    select_folder_title_range_e_h               E〜H
+    select_folder_title_range_i_l               I〜L
+    select_folder_title_range_m_p               M〜P
+    select_folder_title_range_q_t               Q〜T
+    select_folder_title_range_u_z               U〜Z
+    select_folder_label_range_a_d               A \n〜D
+    select_folder_label_range_e_h               E \n〜H
+    select_folder_label_range_i_l               I \n〜L
+    select_folder_label_range_m_p               M \n〜P
+    select_folder_label_range_q_t               Q \n〜T
+    select_folder_label_range_u_z               U \n〜Z
+    select_folder_title_blank                   BLANK
+    select_folder_label_blank                   -
+    select_folder_title_genre_none              NO GENRE
+    select_folder_title_genre_anipop            ANIME・POP
+    select_folder_title_genre_vocaloid          VOCALOID
+    select_folder_title_genre_touhou            TOUHOU
+    select_folder_title_genre_musical           MUSICAL
+    select_folder_title_genre_variety           VARIETY
+    select_folder_title_genre_original          ORIGINAL
+    select_folder_title_genre_hardcore          HARDCORE
+    select_folder_title_version_none            NO VERSION
+    select_folder_title_version_1               VERSION 1.0
+    select_folder_title_version_1_5             VERSION 1.5
+    select_folder_title_version_2               VERSION 2.0
+    select_folder_title_version_2_5             VERSION 2.5
+    select_folder_title_version_3               VERSION 3.0
+    select_folder_title_version_saturn          SATURN
+    select_folder_title_cleartype_noplay        UNPLAYED
+    select_folder_title_cleartype_failed        FAILED
+    select_folder_title_cleartype_clear         CLEAR
+    select_folder_title_cleartype_missless      MISSLESS
+    select_folder_title_cleartype_fullcombo     FULL COMBO
+    select_folder_title_cleartype_allmarvelous  ALL MARVELOUS
+    select_folder_title_all                     ALL SONGS
+    select_folder_title_worldsend               WORLD'S END
+    select_folder_title_worldsend_1             ★
+    select_folder_title_worldsend_2             ★★
+    select_folder_title_worldsend_3             ★★★
+    select_folder_title_worldsend_4             ★★★★
+    select_folder_title_worldsend_5             ★★★★★
+    select_folder_title_favorites               FAVORITES
+    select_folder_title_favorites_worldsend     FAVORITES (W.E.)
+    select_folder_empty                         This Folder does not contain any songs.\nPlease select another folder or grouping method.
+
+    select_song_count_finite    $1<size=40>/$2 SONGS</size>
+    select_song_count_infinite  <size=60>∞</size><voffset=9> SONGS
+    select_song_locked          - $1 LOCKED -
+    select_song_nochart         This difficulty is unavailable to\nplay because there is no chart.
+    select_play_video           This song supports video playback.\nDo you want to play the video?
+    select_score                <mspace=0.9em>SCORE
+    select_notes_designer       <mspace=0.65em>NOTES DESIGNER:
+    select_label_dim            DIM
+    select_label_notespeed      SPEED
+    select_label_offset         OFFSET
+    select_label_give_up        GIVE UP
+    select_timescale_menu       TIMESCALE SELECTION
+    select_timescale_menu_des   Adjust chart playback speed.
+
+# TUTORIAL
+    tutorial_console          GAME CONSOLE
+    tutorial_lanes            LANES
+    tutorial_clear_gauge      CLEAR GAUGE
+    tutorial_clear_threshold  CLEAR THRESHOLD
+    tutorial_skip             SKIP?
+    tutorial_skip_confirm     CONFIRM\nSKIP?
+    tutorial_demoplay         ー DEMO PLAY ー
+
+# GAMEPLAY
+    gameplay_alert_nochart  The selected Chart could not be played.\nReturning to Attract Screen...
+    gameplay_songs_count    $1/<size=17>$2</size> SONGS
+    gameplay_score          SCORE
+    gameplay_personalbest   BEST
+    
+# GAMEPLAY TABLE
+    table_title        TITLE
+    table_score        SCORE
+    table_tempo        TEMPO
+    table_judge_list   JUDGEMENT LIST
+    table_judge_graph  JUDGEMENT GRAPH
+    table_combo        COMBO
+    table_combo_max    MAX COMBO
+    table_combo_total  TOTAL NOTES
+    table_fast_late    FAST / LATE
+    table_speed        SPEED
+    table_difficulty   DIFFICULTY
+    
+# RESULTS
+    results_rnotes      R-NOTES
+    results_percentage  % OF NOTES
+    results_autoplay    AUTO PLAY ACTIVE
+
+# RESULTS DETAIL
+    results_detail_timing_very_early  <mspace=0.8em>VERY EARLY
+    results_detail_timing_early       <mspace=0.8em>EARLY
+    results_detail_timing_perfect     <mspace=0.8em>PERFECT
+    results_detail_timing_late        <mspace=0.8em>LATE
+    results_detail_timing_very_late   <mspace=0.8em>VERY LATE
+
+# USER PROFILE
+    userprofile_title   TITLE
+    userprofile_level   Lv.
+    userprofile_points  SP
+    userprofile_rate    Rate:
+
+# OPTIONS
+    options_title         Options
+    options_title_myroom  My Room
+    options_title_mydata  My Data
+
+    options_common_off                 OFF
+    options_common_on                  ON
+    options_common_none                NONE
+    options_common_value_0             0
+    options_common_value_1             1
+    options_common_value_2             2
+    options_common_value_3             3
+    options_common_value_4             4
+    options_common_value_5             5
+    options_common_value_10            10
+    options_common_value_20            20
+    options_common_value_30            30
+    options_common_value_40            40
+    options_common_value_50            50
+    options_common_value_60            60
+    options_common_value_70            70
+    options_common_value_80            80
+    options_common_value_90            90
+    options_common_value_100           100
+    options_common_color_random        RANDOM
+    options_common_color_lightmagenta  LIGHT MAGENTA
+    options_common_color_lightyellow   LIGHT YELLOW
+    options_common_color_orange        ORANGE
+    options_common_color_lime          LIME
+    options_common_color_red           RED
+    options_common_color_skyblue       SKY BLUE
+    options_common_color_darkyellow    DARK YELLOW
+    options_common_color_lightred      LIGHT RED
+    options_common_color_yellow        YELLOW
+    options_common_color_puregreen     PURE GREEN
+    options_common_color_brightblue    BRIGHT BLUE
+    options_common_color_lightblue     LIGHT BLUE
+    options_common_color_lightgray     LIGHT GRAY
+    options_unknown_value              UNKNOWN VALUE
+    options_invalid_data               INVALID DATA
+
+    options_game         GAME SETTINGS
+    options_game_des     Set the Note Speed and other settings.
+    options_display      DISPLAY SETTINGS
+    options_display_des  Set what is displayed during the Game.
+    options_design       DESIGN SETTINGS
+    options_design_des   Set colors and the appearance of Notes.
+    options_sound        SOUND SETTINGS
+    options_sound_des    Set sounds and volume.
+    options_myroom       MY ROOM
+    options_myroom_des   Choose cosmetic content like Icons, Plates, etc.
+    
+    options_notespeed                      NOTE SPEED
+    options_notespeed_des                  Adjust the speed of Notes.
+    options_notespeed_menu_des             Adjust the speed of Notes to suit you.
+    options_audiooffset                    AUDIO OFFSET
+    options_audiooffset_des                Adjust audio timing.
+    options_audiooffset_menu_des           Adjust audio timing.\nIf music feels LATE, adjust「-」\nIf music feels FAST, adjust「+」
+    options_judgementoffset                JUDGEMENT OFFSET
+    options_judgementoffset_des            Adjust judgement timing.
+    options_judgementoffset_menu_des       Adjust judgement timing.\nIf you get a lot of LATE, adjust「-」\nIf you get a lot of FAST, adjust「+」
+    options_backgrounddim                  BACKGROUND DIM
+    options_backgrounddim_des              Adjust background dim
+    options_backgrounddim_menu_des         Adjust background dim.\nThe higher the value,\nthe darker the background.
+    options_backgrounddim_value_0          NO DIM
+    options_backgrounddim_value_1          DIM +1
+    options_backgrounddim_value_2          DIM +2
+    options_backgrounddim_value_3          DIM +3
+    options_backgrounddim_value_4          DIM +4
+    options_backgrounddim_value_5          MAX DIM
+    options_backgrounddim_value_0_s        NO DIM
+    options_backgrounddim_value_1_s        +1
+    options_backgrounddim_value_2_s        +2
+    options_backgrounddim_value_3_s        +3
+    options_backgrounddim_value_4_s        +4
+    options_backgrounddim_value_5_s        MAX
+    options_backgroundvideo                BACKGROUND VIDEO
+    options_backgroundvideo_des            Choose if Background Videos should play.
+    options_backgroundvideo_menu_des       When playing a song that supports\nvideo playback,you can set\nwhether the video is played or not.
+    options_backgroundvideo_ask            ASK
+    options_backgroundvideo_off_des        Never play background video.
+    options_backgroundvideo_on_des         Always play background video.
+    options_backgroundvideo_ask_des        Ask to play background video if it's available.
+    options_bonusgaugeboost                BONUS GAUGE BOOST
+    options_bonusgaugeboost_des            Choose if Bonus Notes should boost the clear gauge.
+    options_bonusgaugeboost_menu_des       Toggle bonus effect\n(increased clear gauge) ON/OFF
+    options_bonusgaugeboost_off_des        Turn OFF bonus effects.
+    options_bonusgaugeboost_on_des         Turn ON bonus effects.
+    options_mirror                         MIRROR
+    options_mirror_des                     Choose if notes should be mirrored.
+    options_mirror_menu_des                Swaps the placement of Notes.
+    options_mirror_off_des                 No notes mirrored.
+    options_mirror_horizontal              HORIZONTAL
+    options_mirror_horizontal_des          Notes mirrored horizontally.\n(LEFT / RIGHT)
+    options_mirror_vertical                VERTICAL
+    options_mirror_vertical_des            Notes mirrored vertically.\n(UP / DOWN)
+    options_mirror_horizontalvertical      BOTH
+    options_mirror_horizontalvertical_des  Notes mirroed horizontally and vertically.\n(LEFT / RIGHT / UP / DOWN)
+    options_giveup                         GIVE UP
+    options_giveup_des                     Choose if gameplay should end early.
+    options_giveup_menu_des                Choose a condition that should\nend gameplay early.
+    options_giveup_none_des                Don't give up early.
+    options_giveup_notouch                 NO TOUCH
+    options_giveup_notouch_des             Give up after not entering inputs for a certain amount of time.
+    options_giveup_rate_s                  S BORDER
+    options_giveup_rate_s_des              Give up after score can no longer reach Rate S.
+    options_giveup_rate_splus              S+ BORDER
+    options_giveup_rate_splus_des          Give up after score can no longer reach Rate S+.
+    options_giveup_rate_ss                 SS BORDER
+    options_giveup_rate_ss_des             Give up after score can no longer reach Rate SS.
+    options_giveup_rate_ssplus             SS+ BORDER
+    options_giveup_rate_ssplus_des         Give up after score can no longer reach Rate SS+.
+    options_giveup_rate_sss                SSS BORDER
+    options_giveup_rate_sss_des            Give up after score can no longer reach Rate SSS.
+    options_giveup_rate_sssplus            SSS+ BORDER
+    options_giveup_rate_sssplus_des        Give up after score can no longer reach Rate SSS+.
+    options_giveup_rate_master             MASTER BORDER
+    options_giveup_rate_master_des         Give up after score can no longer reach Rate MASTER.
+    options_giveup_fullcombo               FULL COMBO
+    options_giveup_fullcombo_des           Give up after 1 MISS Judgement.
+    options_giveup_missless                MISSLESS
+    options_giveup_missless_des            Give up after more than 5 MISS Judgements.
+    options_giveup_personalbest            PERSONAL BEST
+    options_giveup_personalbest_des        Give up after score can no longer reach Personal Best.
+    options_giveup_stageup_100             STAGE UP (100)
+    options_giveup_stageup_100_des         Give up after 100 mistakes.\n(GREAT, GOOD, MISS)
+    options_giveup_stageup_50              STAGE UP (50)
+    options_giveup_stageup_50_des          Give up after 50 mistakes.\n(GREAT, GOOD, MISS)
+    options_giveup_stageup_20              STAGE UP (20)
+    options_giveup_stageup_20_des          Give up after 20 mistakes.\n(GREAT, GOOD, MISS)
+    options_giveup_stageup_10              STAGE UP (10)
+    options_giveup_stageup_10_des          Give up after 10 mistakes.\n(GREAT, GOOD, MISS)
+    options_autoplay                       AUTO PLAY
+    options_autoplay_des                   Choose if auto play is enabled.
+    options_autoplay_menu_des              Toggle automatic perfect gameplay\nON/OFF.
+    options_autoplay_on_des                Automatically play charts.\nScores will not be saved.
+    options_autoplay_off_des               Manually play charts.\nScores will be saved.
+
+    options_judgementposition               JUDGEMENT POSITION
+    options_judgementposition_des           Adjust the position of judgements.
+    options_judgementposition_menu_des      Adjust the position of judgements.
+    options_judgementposition_bottom        BOTTOM
+    options_judgementposition_center        CENTER
+    options_judgementposition_top           TOP
+    options_judgementdetail                 JUDGEMENT DETAIL
+    options_judgementdetail_des             Choose if FAST/LATE should be displayed.
+    options_judgementdetail_menu_des        Choose if FAST/LATE should\nbe displayed.
+    options_guidelineinterval               GUIDE LINE INTERVAL
+    options_guidelineinterval_des           Adjust the spacing between guide lines.
+    options_guidelineinterval_menu_des      Adjust the spacing between\nguide lines.
+    options_guidelineinterval_a             A TYPE
+    options_guidelineinterval_b             B TYPE
+    options_guidelineinterval_c             C TYPE
+    options_guidelineinterval_d             D TYPE
+    options_guidelineinterval_e             E TYPE
+    options_guidelineinterval_f             F TYPE
+    options_guidelineinterval_g             G TYPE
+    options_guidelineopacity                GUIDE LINE OPACITY
+    options_guidelineopacity_des            Adjust the opacity of guide lines.
+    options_guidelineopacity_menu_des       Adjust the opacity of guide lines.
+    options_displayopacity                  DISPLAY OPACITY
+    options_displayopacity_des              Adjust the opacity of the display.
+    options_displayopacity_menu_des         Adjust the opacity of the display.
+    options_measurelinedisplay              DISPLAY MEASURE LINES
+    options_measurelinedisplay_des          Choose if measure lines should be displayed.
+    options_measurelinedisplay_menu_des     Choose if measure lines should\nbe displayed.
+    options_measurelinedisplay_measure      MEASURE
+    options_measurelinedisplay_beat         BEAT
+    options_measurelinedisplay_measurebeat  BOTH
+    options_centerdisplay                   CENTER DISPLAY
+    options_centerdisplay_des               Choose what should be displayed in the center.
+    options_centerdisplay_menu_des          Choose what should be\ndisplayed in the center.
+    options_centerdisplay_none_des          Display nothing in the center.
+    options_centerdisplay_combo             COMBO
+    options_centerdisplay_combo_des         Display COMBO in the center.
+    options_centerdisplay_scoreplus         SCORE\n(PLUS METHOD)
+    options_centerdisplay_scoreplus_des     Display additive score in the center.
+    options_centerdisplay_scoreminus        SCORE\n(MINUS METHOD)
+    options_centerdisplay_scoreminus_des    Display subtractive score in the center.
+    options_centerdisplay_scoreaverage      SCORE\n(AVERAGE METHOD)
+    options_centerdisplay_scoreaverage_des  Display average / pace score in the center.
+    options_centerdisplay_rate_s            S BORDER
+    options_centerdisplay_rate_s_des        Display difference to S Border. If the score is lower, display nothing.
+    options_centerdisplay_rate_splus        S+ BORDER
+    options_centerdisplay_rate_splus_des    Display difference to S+ Border. If the score is lower, display nothing.
+    options_centerdisplay_rate_ss           SS BORDER
+    options_centerdisplay_rate_ss_des       Display difference to SS Border. If the score is lower, display nothing.
+    options_centerdisplay_rate_ssplus       SS+ BORDER
+    options_centerdisplay_rate_ssplus_des   Display difference to SS+ Border. If the score is lower, display nothing.
+    options_centerdisplay_rate_sss          SSS BORDER
+    options_centerdisplay_rate_sss_des      Display difference to SSS Border. If the score is lower, display nothing.
+    options_centerdisplay_rate_sssplus      SSS+ BORDER
+    options_centerdisplay_rate_sssplus_des  Display difference to SSS+ Border. If the score is lower, display nothing.
+    options_centerdisplay_personalbest      PERSONAL BEST
+    options_centerdisplay_personalbest_des  Display difference to your personal best. If the score is lower, display nothing.
+    options_centerdisplay_miss              MISS COUNTER
+    options_centerdisplay_miss_des          Display the amount of MISS Judgements.
+    options_centerdisplay_mistake           MISTAKE COUNTER
+    options_centerdisplay_mistake_des       Display the amount of GREAT, GOOD, MISS Judgements.
+    options_topdisplay                      TOP DISPLAY
+    options_topdisplay_des                  Choose what should be displayed at the top.
+    options_topdisplay_menu_des             Choose what should be\ndisplayed at the top.
+    options_topdisplay_scoreplus            SCORE\n(PLUS METHOD)
+    options_topdisplay_scoreplus_des        Display additive score at the top.
+    options_topdisplay_scoreminus           SCORE\n(MINUS METHOD)
+    options_topdisplay_scoreminus_des       Display subtractive score at the top.
+    options_topdisplay_scoreaverage         SCORE\n(AVERAGE METHOD)
+    options_topdisplay_scoreaverage_des     Display average / pace score at the top.
+    options_topdisplay_personalbest         PERSONAL BEST
+    options_topdisplay_personalbest_des     Display personal best at the top.
+    options_leveldisplay                    LEVEL DISPLAY
+    options_leveldisplay_des                Choose if the level should be displayed.
+    options_leveldisplay_menu_des           Choose if the level\nshould be displayed.
+    options_leveldisplay_off_des            Level will be hidden, and LEVEL UP sequence will be skipped.
+    options_leveldisplay_on_des             Level will be displayed normally.
+    options_ratingdisplay                   RATING DISPLAY
+    options_ratingdisplay_des               Choose if the rating should be displayed.
+    options_ratingdisplay_menu_des          Choose if the rating\nshould be displayed.
+    options_ratingdisplay_off_des           Rating will be hidden.
+    options_ratingdisplay_on_des            Rating will be displayed normally.
+
+    options_consolecolor                     CONSOLE COLOR
+    options_consolecolor_des                 Change the color palette of the console LEDs.
+    options_consolecolor_menu_des            Change the color palette\nof the console LEDs.
+    options_consolecolor_preview             PREVIEW
+    options_judgementlinecolor               JUDGEMENT LINE COLOR
+    options_judgementlinecolor_menu          JUDGEMENT LINE COLOR SELECTION
+    options_judgementlinecolor_des           Change the color of the judgement line.
+    options_judgementlinecolor_menu_des      Change the color of the\njudgement line.
+    options_notethickness                    NOTE THICKNESS
+    options_notethickness_des                Adjust the thickness of notes.
+    options_notethickness_menu_des           Adjust the thickness of notes.
+    options_judgementlinethickness           JUDGEMENT LINE THICKNESS
+    options_judgementlinethickness_des       Adjust the thickness of the judgement line.
+    options_judgementlinethickness_menu_des  Adjust the thickness of\nthe judgement line.
+    options_color_slide_ccw                  ← SLIDE COLOR
+    options_color_slide_ccw_des              Adjust the color of ← Slide Notes.
+    options_color_slide_ccw_menu_des         Adjust the color of ← Slide Notes.
+    options_color_slide_clw                  → SLIDE COLOR
+    options_color_slide_clw_des              Adjust the color of → Slide Notes.
+    options_color_slide_clw_menu_des         Adjust the color of → Slide Notes.
+    options_color_snap_fwd                   ↑ SNAP COLOR
+    options_color_snap_fwd_des               Adjust the color of ↑ Snap Notes.
+    options_color_snap_fwd_menu_des          Adjust the color of ↑ Snap Notes.
+    options_color_snap_bwd                   ↓ SNAP COLOR
+    options_color_snap_bwd_des               Adjust the color of ↓ Snap Notes.
+    options_color_snap_bwd_menu_des          Adjust the color of ↓ Snap Notes.
+    options_color_touch                      TOUCH COLOR
+    options_color_touch_des                  Adjust the color of Touch Notes.
+    options_color_touch_menu_des             Adjust the color of Touch Notes.
+    options_color_chain                      CHAIN COLOR
+    options_color_chain_des                  Adjust the color of Chain Notes.
+    options_color_chain_menu_des             Adjust the color of Chain Notes.
+    options_color_hold                       HOLD COLOR
+    options_color_hold_des                   Adjust the color of Hold Notes.
+    options_color_hold_menu_des              Adjust the color of Hold Notes.
+    options_invertslidegradient              INVERT SLIDE GRADIENT
+    options_invertslidegradient_des          Choose if the gradient of slide notes should be reversed.
+    options_invertslidegradient_menu_des     Choose if the gradient of slide notes\nshould be reversed.
+    options_effect_pop                       NOTE EFFECT (POP)
+    options_effect_pop_des                   Choose what POP effect should be displayed.
+    options_effect_pop_menu_des              Choose what POP effect should\nbe displayed.
+    options_effect_pop_sparkle               SPARKLE
+    options_effect_pop_bubble                BUBBLE
+    options_effect_shoot                     NOTE EFFECT (SHOOT)
+    options_effect_shoot_des                 Choose what SHOOT effect should be displayed.
+    options_effect_shoot_menu_des            Choose what SHOOT effect should\nbe displayed.
+    options_effect_shoot_a                   A TYPE
+    options_effect_shoot_b                   B TYPE
+    options_effect_shoot_c                   C TYPE
+    options_effect_shoot_opacity             NOTE EFFECT (SHOOT) OPACITY
+    options_effect_shoot_opacity_des         Choose how bright the SHOOT effect should be.
+    options_effect_shoot_opacity_menu_des    Choose how bright the\nSHOOT effect should be.
+    options_effect_bonus                     BONUS EFFECT
+    options_effect_bonus_des                 Choose how Bonus effects should be displayed.
+    options_effect_bonus_menu_des            Choose how Bonus effects should\nbe displayed.
+    options_effect_rnote                     R-NOTE EFFECT
+    options_effect_rnote_des                 Choose how R-Note effects should be displayed.
+    options_effect_rnote_menu_des            Choose how R-Note effects should\nbe displayed.
+    options_keybeams                         KEYBEAMS
+    options_keybeams_des                     Choose how keybeams should be displayed.
+    options_keybeams_menu_des                Choose how keybeams should\nbe displayed.
+    options_keybeams_off_des                 Don't display keybeams
+    options_keybeams_normal                  NORMAL
+    options_keybeams_normal_des              Display solid white keybeams wherever inputs are.
+    options_keybeams_judgement               JUDGEMENT
+    options_keybeams_judgement_des           Display colored keybeams based on note judgements.
+    options_background                       BACKGROUND
+    options_background_des                   Choose what background should be displayed.
+    options_background_menu_des              Choose what background should\nbe displayed.
+    options_background_auto                  AUTO
+    options_background_saturn                SATURN
+    options_background_version3              VERSION 3
+    options_background_version2              VERSION 2
+    options_background_version1              VERSION 1
+    options_background_boss                  BOSS
+    options_background_stageup               STAGE UP
+    options_background_worldsend             WORLD'S END
+    options_background_jacket                JACKET
+
+    options_systemsound           SYSTEM SOUND EFFECTS
+    options_systemsound_menu      SYSTEM SOUND SELECTION
+    options_systemsound_des       Choose system sound effects.
+    options_systemsound_menu_des  Choose system sound effects.
+    options_systemmusic           SYSTEM MUSIC
+    options_systemmusic_menu      SYSTEM MUSIC SELECTION
+    options_systemmusic_des       Choose system background music.
+    options_systemmusic_menu_des  Choose system background music.
+    options_notesound             NOTE SOUND EFFECTS
+    options_notesound_menu        NOTE SOUND SELECTION
+    options_notesound_des         Choose note sound effects.
+    options_notesound_menu_des    Choose note sound effects.
+
+    options_volume_systemmusic            SYSTEM MUSIC VOLUME
+    options_volume_systemmusic_des        Adjust the volume of system background music.
+    options_volume_systemmusic_menu_des   Adjust the volume of\nsystem background music.
+    options_volume_systemsound            SYSTEM SOUND VOLUME
+    options_volume_systemsound_des        Adjust the volume of system sound effects.
+    options_volume_systemsound_menu_des   Adjust the volume of\nsystem sound effects.
+    options_volume_notesound              NOTE SOUND VOLUME
+    options_volume_notesound_des          Adjust the volume of note sound effects.
+    options_volume_notesound_menu_des     Adjust the volume of\nnote sound effects.
+    options_volume_chartaudio             CHART AUDIO VOLUME
+    options_volume_chartaudio_des         Adjust the volume of chart audio.
+    options_volume_chartaudio_menu_des    Adjust the volume of\nchart audio.
+    options_volume_guide                  GUIDE VOLUME
+    options_volume_guide_des              Adjust the volume of Guide sounds.
+    options_volume_guide_menu_des         Adjust the volume of\nGuide sounds.
+    options_volume_touch                  TOUCH VOLUME
+    options_volume_touch_des              Adjust the volume of Touch sounds.
+    options_volume_touch_menu_des         Adjust the volume of\nTouch sounds.
+    options_volume_chain                  CHAIN VOLUME
+    options_volume_chain_des              Adjust the volume of Chain sounds.
+    options_volume_chain_menu_des         Adjust the volume of\nChain sounds.
+    options_volume_hold                   HOLD VOLUME
+    options_volume_hold_des               Adjust the volume of Hold sounds.
+    options_volume_hold_menu_des          Adjust the volume of\nHold sounds.
+    options_volume_slide                  SLIDE VOLUME
+    options_volume_slide_des              Adjust the volume of Slide sounds.
+    options_volume_slide_menu_des         Adjust the volume of\nSlide sounds.
+    options_volume_snap                   SNAP VOLUME
+    options_volume_snap_des               Adjust the volume of Snap sounds.
+    options_volume_snap_menu_des          Adjust the volume of\nSnap sounds.
+    options_volume_bonus                  BONUS VOLUME
+    options_volume_bonus_des              Adjust the volume of Bonus sounds.
+    options_volume_bonus_menu_des         Adjust the volume of\nBonus sounds.
+    options_volume_rnote                  R-NOTE VOLUME
+    options_volume_rnote_des              Adjust the volume of R-Note sounds.
+    options_volume_rnote_menu_des         Adjust the volume of\nR-Note sounds.
+    options_volume_navigator              NAVIGATOR VOLUME
+    options_volume_navigator_des          Adjust the volume of navigator voice lines.
+    options_volume_navigator_menu_des     Adjust the volume of\nnavigator voice lines.
+    options_navigatorvoice                NAVIGATOR VOICE
+    options_navigatorvoice_des            Adjust if Navigators should cheer during gameplay.
+    options_navigatorvoice_menu_des       Adjust if Navigators should\ncheer during gameplay.
+    options_navigatorvoice_on_des         Always play Navigator voice lines.
+    options_navigatorvoice_menuonly       MENU ONLY
+    options_navigatorvoice_menuonly_des   Only play Navigator voice lines in menus.
+    options_navigatorvoice_gameonly       GAME ONLY
+    options_navigatorvoice_gameonly_des   Only play Navigator voice lines in gameplay.
+    options_navigatorvoice_off_des        Never play Navigator voice lines.
+    options_guidesoundsync                GUIDE SOUND SYNC
+    options_guidesoundsync_des            Adjust what Guide sounds should be synchronised to.
+    options_guidesoundsync_menu_des       Adjust what Guide sounds\nshould be synchronised to.
+    options_guidesoundsync_audio          AUDIO
+    options_guidesoundsync_audio_des      Guide sounds will trigger with the music.
+    options_guidesoundsync_visual         VISUAL
+    options_guidesoundsync_visual_des     Guide sounds will trigger when a note visually crosses the judgement line.
+    options_guidesoundsync_judgement      JUDGEMENT
+    options_guidesoundsync_judgement_des  Guide sounds will trigger on the perfect judgement timing of a note.
+   
+# MY ROOM
+    options_myroom_name                        CHANGE NAME
+    options_myroom_name_menu                   NAME SELECTION
+    options_myroom_name_des                    Choose a name for your Profile.
+    options_myroom_name_menu_des               Choose a name for your Profile.
+    options_myroom_name_center_des             Please enter the name of the player.\nThe name can be changed at any time.
+    options_myroom_title                       CHANGE TITLE
+    options_myroom_title_menu                  TITLE SELECTION
+    options_myroom_title_des                   Choose a Title for your Profile.
+    options_myroom_title_menu_des              Choose a Title for your Profile.
+    options_myroom_title_unlock_des            Achieve 'ALL MARVELOUS' on all Difficulties of the Song.
+    options_myroom_title_worldsend_unlock_des  Achieve 'ALL MARVELOUS' on all WORLD'S END charts of the Song.
+    options_myroom_icon                        CHANGE ICON
+    options_myroom_icon_menu                   ICON SELECTION
+    options_myroom_icon_des                    Choose an Icon for your Profile.
+    options_myroom_icon_menu_des               Choose an Icon for your Profile.
+    options_myroom_icon_unlock_des             Achieve 'CLEAR' on all Difficulties of the Song.
+    options_myroom_icon_worldsend_unlock_des   Achieve 'CLEAR' on all WORLD'S END charts of the Song.
+    options_myroom_plate                       CHANGE PLATE
+    options_myroom_plate_menu                  PLATE SELECTION
+    options_myroom_plate_des                   Choose a Plate for your Profile.
+    options_myroom_plate_menu_des              Choose a Plate for your Profile.
+    options_myroom_navigator                   CHANGE NAVIGATOR
+    options_myroom_navigator_menu              NAVIGATOR SELECTION
+    options_myroom_navigator_des               Choose a Navigator to accompany you.
+    options_myroom_navigator_menu_des          Choose a Navigator to\naccompany you.
+    options_myroom_emblem                      CHANGE EMBLEM
+    options_myroom_emblem_menu                 EMBLEM SELECTION
+    options_myroom_emblem_des                  Choose an Emblem for your Profile.
+    options_myroom_emblem_menu_des             Choose an Emblem for your Profile.
+    options_myroom_emblem_unlock_des           Stage Up 『$1』 $2 Victory!!
+    options_myroom_exit                        EXIT
+    options_myroom_exit_des                    Leave MY ROOM.
+
+    mydata_count_title      Titles
+    mydata_count_icon       Icons
+    mydata_count_clear      CLEAR
+    mydata_count_fullcombo  FULL COMBO
+    mydata_count_master     MASTER
+
+    myroom_continue  Would you like to <color=#F000A4>CONTINUE</color>?\n\nYou will stay logged into\nyour current profile.
+
+# STAGE UP
+    stageup_title            Stage Up
+    stageup_alert_no_stages  No Stages could be found.\nReturning to Mode Select...
+    stageup_explanation      Mode Explanation
+    stageup_explanation_des  • Start by trying a stage that suits your skill level!\n• Play three songs, make sure your LIFE does not hit 0!\n• Check the LIFE loss conditions when selecting a stage!
+    stageup_stage            STAGE
+    stageup_easy             EASY
+    stageup_hard             HARD
+    stageup_song_1           1.
+    stageup_song_2           2.
+    stageup_song_3           3.
+    stageup_info_a           or Below
+    stageup_info_b           Mistakes trigger Fail
+    stageup_info_c           Every Song
+    stageup_info_d           Recovery
+    stageup_totalscore       TOTAL\nSCORE
+    
+    stageup_cleartype_blue     BLUE
+    stageup_cleartype_silver   SILVER
+    stageup_cleartype_gold     GOLD
+    stageup_cleartype_rainbow  RAINBOW
+    
+# SESSION SUMMARY
+    summary_totalscore  TOTAL  SCORE
+    summary_rate        Rate
+    
+# ITEM GET
+    item_get_title        TITLE UNLOCKED!
+    item_get_icon         ICON UNLOCKED!
+    item_get_emblem       EMBLEM UNLOCKED!
+    item_get_myroom_hint  You can now select it in MY ROOM.
+    
+# SEE YOU
+    seeyou_no_image_title        NO IMAGE FOUND
+    seeyou_no_image_explanation  The selected Navigator does not define\na valid image file for this scene.
+    
+# ERROR
+    error_title         An Error has occurred.
+    error_input_hint    Press the <color=#FF0000>TEST</color> button to close the game.
+    error_message_0000  #0000:An unknown Error occurred.\nPlease see the manual for details.
+    error_message_1001  #1001:No Music Data was found.\nPlease see the manual for details.
+    error_message_1002  #1002:No Title Data was found.\nPlease see the manual for details.
+    error_message_1003  #1003:No Icon Data was found.\nPlease see the manual for details.
+    error_message_1004  #1004:No Plate Data was found.\nPlease see the manual for details.
+    error_message_1005  #1005:No Emblem Data was found.\nPlease see the manual for details.
+    error_message_1006  #1006:No Navigator Data was found.\nPlease see the manual for details.
+    error_message_1007  #1007:No Console Color Data was found.\nPlease see the manual for details.
+    error_message_1008  #1008:No System Music Data was found.\nPlease see the manual for details.
+    error_message_1009  #1009:No System Sound Data was found.\nPlease see the manual for details.
+    error_message_1010  #1010:No Note Sound Data was found.\nPlease see the manual for details.
+    error_message_1011  #1011:No Judgement Line Color Data was found.\nPlease see the manual for details.
+    error_message_2001  #2001:No Locale was found.\nPlease see the manual for details.
+    error_message_2002  #2002:No LED data was found.\nPlease see the manual for details.
+    error_message_3001  #3001:Chart failed to load.\nPlease see the manual for details.
+    error_message_3002  #3002:Entry was not found.\nPlease see the manual for details.

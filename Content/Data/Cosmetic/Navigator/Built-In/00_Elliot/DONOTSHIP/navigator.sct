@@ -1,0 +1,771 @@
+@SCT_VERSION  2
+@TYPE         Navigator
+
+@ID    default_00
+@NAME  Elliot
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default Navigator in SATURN.
+@RARITY       0
+
+@ARTIST          創-taro
+@VOICE           
+
+@SIZE            512  1024
+@OFFSET          0    0   
+@MARGIN          160  96   224  800 
+
+@BLINK_INTERVAL  4000.000000
+@BLINK_DURATION  250.000000
+
+@NOISY           FALSE
+
+@TEXTURES  
+    icon                         images/icon.png
+    body                         images/body.png
+    face_neutral_a               images/face_neutral_a.png
+    face_neutral_b               images/face_neutral_b.png
+    face_neutral_c               images/face_neutral_c.png
+    face_amazed_a                images/face_amazed_a.png
+    face_amazed_b                images/face_amazed_b.png
+    face_amazed_c                images/face_amazed_c.png
+    face_angry_a                 images/face_angry_a.png
+    face_angry_b                 images/face_angry_b.png
+    face_angry_c                 images/face_angry_c.png
+    face_grinning_a              images/face_grinning_x.png
+    face_grinning_b              images/face_grinning_x.png
+    face_grinning_c              images/face_grinning_x.png
+    face_laughing_a              images/face_laughing_x.png
+    face_laughing_b              images/face_laughing_x.png
+    face_laughing_c              images/face_laughing_x.png
+    face_smiling_a               images/face_smiling_x.png
+    face_smiling_b               images/face_smiling_x.png
+    face_smiling_c               images/face_smiling_x.png
+    face_startled_a              images/face_startled_x.png
+    face_startled_b              images/face_startled_x.png
+    face_startled_c              images/face_startled_x.png
+    face_surprised_a             images/face_surprised_a.png
+    face_surprised_b             images/face_surprised_b.png
+    face_surprised_c             images/face_surprised_c.png
+    face_troubled_a              images/face_troubled_a.png
+    face_troubled_b              images/face_troubled_b.png
+    face_troubled_c              images/face_troubled_c.png
+    seeyou_standard_good         images/seeyou_standard_good.png
+    seeyou_standard_neutral      images/seeyou_standard_neutral.png
+    seeyou_standard_bad          images/seeyou_standard_bad.png
+    seeyou_stageup_clear         images/seeyou_stageup_clear.png
+    seeyou_stageup_failed        images/seeyou_stageup_failed.png
+
+@WRITING  
+    en-US
+        attract_title_call
+            "SATURN!" "audio/attract_title_call.wav" 1000.0 Neutral
+
+        welcome_login_scancard
+            "Scan your card, if you have one." "audio/welcome_login_scancard.wav" 1000.0 Neutral
+
+        welcome_login_card_ok
+            "Scan Success!" "audio/welcome_login_card_ok.wav" 1000.0 Laughing
+
+        welcome_login_card_error
+            "Ah... something's not right..." "audio/welcome_login_card_error_0.wav" 1000.0 Troubled
+            "Ah... that didn't work out..."  "audio/welcome_login_card_error_1.wav" 1000.0 Troubled
+
+        welcome_login_card_new
+            "This is a new card. What would you like to do with it?" "audio/welcome_login_card_new.wav" 1000.0 Surprised
+
+        welcome_login_card_known
+            "Nice to meet you. Shall we play?" "audio/welcome_login_card_known.wav" 1000.0 Neutral
+
+        welcome_profile_new_name
+            "Please choose a name. You can change it again at any time." "audio/welcome_profile_new_name.wav" 1000.0 Neutral
+
+        welcome_profile_new_datacreated
+            "I've created your data." "audio/welcome_profile_new_datacreated.wav" 1000.0 Neutral
+
+        welcome_profile_select
+            "Please choose a profile." "audio/welcome_profile_select.wav" 1000.0 Neutral
+
+        welcome_profile_link
+            "Please choose a profile to link your card to." "audio/welcome_profile_link.wav" 1000.0 Neutral
+
+        welcome_greet_new_greeting
+            "Welcome to the world of SATURN." "audio/welcome_greet_new_greeting.wav" 1000.0 Neutral
+
+        welcome_greet_new_introduction
+            "My name is Elliot, I watch over this realm. I'll accompany you whilst you play." "audio/welcome_greet_new_introduction.wav" 1000.0 Neutral
+
+        welcome_greet_new_tutorial
+            "Let's get started then! Shall we go through the tutorial together?" "audio/welcome_greet_new_tutorial.wav" 1000.0 Neutral
+
+        welcome_greet_known
+            "Welcome back! Let's get going!"                       "audio/welcome_greet_known_0.wav" 1000.0 Neutral
+            "Welcome back! I can't wait to see how you do today~!" "audio/welcome_greet_known_1.wav" 1000.0 Laughing
+            "Right, let's get started!"                            "audio/welcome_greet_known_2.wav" 1000.0 Neutral
+
+        welcome_greet_known_inactive
+            "Wow, it's been a while since we've seen each other. Welcome back..!"       "audio/welcome_greet_known_inactive_0.wav" 1000.0 Surprised
+            "It's been a long time, hasn't it? I'm glad to see you again."              "audio/welcome_greet_known_inactive_1.wav" 1000.0 Laughing
+            "You've been slacking off, huh..? Maybe I'll have to be harder on you."     "audio/welcome_greet_known_inactive_2.wav" 1000.0 Angry
+            "I was getting bored... but you'll keep me entertained, isn't that right~?" "audio/welcome_greet_known_inactive_3.wav" 1000.0 Smiling
+
+        welcome_greet_continue
+            "Haven't had enough yet? That's alright, I'll stay by your side for however long you like!" "audio/welcome_greet_continue_0.wav" 1000.0 Laughing
+            "Back for more, eh? Let's go then!"                                                         "audio/welcome_greet_continue_1.wav" 1000.0 Amazed
+            "Let's carry on, I'm ready for more!"                                                       "audio/welcome_greet_continue_2.wav" 1000.0 Amazed
+
+        welcome_greet_continue_often
+            "Woah, you're really eager today, huh?"                                                                 "audio/welcome_greet_continue_often_0.wav" 1000.0 Surprised
+            "Aheh, don't forget to drink water!"                                                                    "audio/welcome_greet_continue_often_1.wav" 1000.0 Laughing
+            "Aheh, you must really like me..."                                                                      "audio/welcome_greet_continue_often_2.wav" 1000.0 Amazed
+            "You know, I could destroy you with a snap of my finger... letting you win is just more fun though~..." "audio/welcome_greet_continue_often_3.wav" 1000.0 Smiling
+            "You really put up a fight last time! Aheh.. just kidding. I'm only playing nice~"                      "audio/welcome_greet_continue_often_4.wav" 1000.0 Grinning
+
+        mode_select_greet
+            "Choose the mode you'd like to play!" "audio/mode_select_greet.wav" 1000.0 Neutral
+
+        mode_select_exit
+            "Oh, changed your mind? Ah well, that's alright..." "audio/mode_select_exit.wav" 1000.0 Neutral
+
+        mode_select_singleplayer
+            "Single play!" "audio/mode_select_singleplayer.wav" 1000.0 Neutral
+
+        mode_select_multiplayer
+            "Multi play!" "audio/mode_select_multiplayer.wav" 1000.0 Neutral
+
+        mode_select_freetime
+            "Single Play Free time!" "audio/mode_select_freetime.wav" 1000.0 Neutral
+
+        mode_select_stageup
+            "Stage-Up!" "audio/mode_select_stageup.wav" 1000.0 Neutral
+
+        mode_select_practice
+            "Practice Mode!" "audio/mode_select_practice.wav" 1000.0 Neutral
+
+        mode_select_myroom
+            "My Room!" "audio/mode_select_myroom.wav" 1000.0 Neutral
+
+        mode_select_input_explanation
+            "In SATURN, you navigate menus by touching and sliding on the controller with your hands. Try touching a glowing area!" "audio/mode_select_input_explanation.wav" 1000.0 Neutral
+
+        mode_select_stageup_caution
+            "In "Stage Up", your game ends when LIFE reaches zero. Are you sure you want to proceed?" "audio/mode_select_stageup_caution.wav" 1000.0 Neutral
+
+        mode_select_timeup
+            "Time's up! Let's play single player for now." "audio/mode_select_timeup.wav" 1000.0 Neutral
+
+        song_select_greet_first
+            "Now then! Pick the first song to play." "audio/song_select_greet_first.wav" 1000.0 Neutral
+
+        song_select_greet_last
+            "Now then! Pick the final song to play." "audio/song_select_greet_last.wav" 1000.0 Neutral
+
+        song_select_greet_next
+            "Now then! Pick the next song to play." "audio/song_select_greet_next.wav" 1000.0 Neutral
+
+        song_select_exit
+            "Are you done playing for now?" "audio/song_select_exit_0.wav" 1000.0 Neutral
+            "Would you like to stop?"       "audio/song_select_exit_1.wav" 1000.0 Neutral
+
+        song_select_exit_confirm
+            "Well, let's carry on later."       "audio/song_select_exit_confirm_0.wav" 1000.0 Neutral
+            "Alright, let's stop here for now." "audio/song_select_exit_confirm_1.wav" 1000.0 Neutral
+
+        song_select_folder_sort_default
+            "Default grouping!" "audio/song_select_folder_sort_default.wav" 1000.0 Neutral
+
+        song_select_folder_sort_genre
+            "Group by genre!" "audio/song_select_folder_sort_genre.wav" 1000.0 Neutral
+
+        song_select_folder_sort_level
+            "Group by level!" "audio/song_select_folder_sort_level.wav" 1000.0 Neutral
+
+        song_select_folder_sort_version
+            "Group by version!" "audio/song_select_folder_sort_version.wav" 1000.0 Neutral
+
+        song_select_folder_sort_title
+            "Group by title!" "audio/song_select_folder_sort_title.wav" 1000.0 Neutral
+
+        song_select_folder_sort_artist
+            "Group by artist!" "audio/song_select_folder_sort_artist.wav" 1000.0 Neutral
+
+        song_select_folder_sort_notesdesigner
+            "Group by notes designer!" "audio/song_select_folder_sort_notesdesigner.wav" 1000.0 Neutral
+
+        song_select_folder_sort_cleartype
+            "Group by clear type!" "audio/song_select_folder_sort_cleartype.wav" 1000.0 Neutral
+
+        song_select_folder_sort_all
+            "Group all!" "audio/song_select_folder_sort_all.wav" 1000.0 Neutral
+
+        song_select_folder_genre_none
+            "No Genre!" "audio/song_select_folder_genre_none.wav" 1000.0 Neutral
+
+        song_select_folder_genre_animepop
+            "Anime - Pop!" "audio/song_select_folder_genre_animepop.wav" 1000.0 Neutral
+
+        song_select_folder_genre_vocaloid
+            "Vocaloid!" "audio/song_select_folder_genre_vocaloid.wav" 1000.0 Neutral
+
+        song_select_folder_genre_touhou
+            "Touhou!" "audio/song_select_folder_genre_touhou.wav" 1000.0 Neutral
+
+        song_select_folder_genre_musical
+            "Musical!" "audio/song_select_folder_genre_musical.wav" 1000.0 Neutral
+
+        song_select_folder_genre_variety
+            "Variety!" "audio/song_select_folder_genre_variety.wav" 1000.0 Neutral
+
+        song_select_folder_genre_original
+            "Original!" "audio/song_select_folder_genre_original.wav" 1000.0 Neutral
+
+        song_select_folder_genre_hardcore
+            "Hardcore!" "audio/song_select_folder_genre_hardcore.wav" 1000.0 Neutral
+
+        song_select_folder_level_0
+            "Level zero!" "audio/song_select_folder_level_0.wav" 1000.0 Neutral
+
+        song_select_folder_level_0_plus
+            "Level zero plus!" "audio/song_select_folder_level_0_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_1
+            "Level one!" "audio/song_select_folder_level_1.wav" 1000.0 Neutral
+
+        song_select_folder_level_1_plus
+            "Level one plus!" "audio/song_select_folder_level_1_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_2
+            "Level two!" "audio/song_select_folder_level_2.wav" 1000.0 Neutral
+
+        song_select_folder_level_2_plus
+            "Level two plus!" "audio/song_select_folder_level_2_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_3
+            "Level three!" "audio/song_select_folder_level_3.wav" 1000.0 Neutral
+
+        song_select_folder_level_3_plus
+            "Level three plus!" "audio/song_select_folder_level_3_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_4
+            "Level four!" "audio/song_select_folder_level_4.wav" 1000.0 Neutral
+
+        song_select_folder_level_4_plus
+            "Level four plus!" "audio/song_select_folder_level_4_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_5
+            "Level five!" "audio/song_select_folder_level_5.wav" 1000.0 Neutral
+
+        song_select_folder_level_5_plus
+            "Level five plus!" "audio/song_select_folder_level_5_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_6
+            "Level six!" "audio/song_select_folder_level_6.wav" 1000.0 Neutral
+
+        song_select_folder_level_6_plus
+            "Level six plus!" "audio/song_select_folder_level_6_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_7
+            "Level seven!" "audio/song_select_folder_level_7.wav" 1000.0 Neutral
+
+        song_select_folder_level_7_plus
+            "Level seven plus!" "audio/song_select_folder_level_7_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_8
+            "Level eight!" "audio/song_select_folder_level_8.wav" 1000.0 Neutral
+
+        song_select_folder_level_8_plus
+            "Level eight plus!" "audio/song_select_folder_level_8_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_9
+            "Level nine!" "audio/song_select_folder_level_9.wav" 1000.0 Neutral
+
+        song_select_folder_level_9_plus
+            "Level nine plus!" "audio/song_select_folder_level_9_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_10
+            "Level ten!" "audio/song_select_folder_level_10.wav" 1000.0 Neutral
+
+        song_select_folder_level_10_plus
+            "Level ten plus!" "audio/song_select_folder_level_10_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_11
+            "Level eleven!" "audio/song_select_folder_level_11.wav" 1000.0 Neutral
+
+        song_select_folder_level_11_plus
+            "Level eleven plus!" "audio/song_select_folder_level_11_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_12
+            "Level twelve!" "audio/song_select_folder_level_12.wav" 1000.0 Neutral
+
+        song_select_folder_level_12_plus
+            "Level twelve plus!" "audio/song_select_folder_level_12_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_13
+            "Level thirteen!" "audio/song_select_folder_level_13.wav" 1000.0 Neutral
+
+        song_select_folder_level_13_plus
+            "Level thirteen plus!" "audio/song_select_folder_level_13_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_14
+            "Level fourteen!" "audio/song_select_folder_level_14.wav" 1000.0 Neutral
+
+        song_select_folder_level_14_plus
+            "Level fourteen plus!" "audio/song_select_folder_level_14_plus.wav" 1000.0 Neutral
+
+        song_select_folder_level_15
+            "Level fifteen!" "audio/song_select_folder_level_15.wav" 1000.0 Neutral
+
+        song_select_folder_level_15_plus
+            "Level fifteen plus!" "audio/song_select_folder_level_15_plus.wav" 1000.0 Neutral
+
+        song_select_folder_no_chart
+            "No chart! Ah... you can't play these." "audio/song_select_folder_no_chart.wav" 1000.0 Neutral
+
+        song_select_folder_version_1
+            "Version one!" "audio/song_select_folder_version_1.wav" 1000.0 Neutral
+
+        song_select_folder_version_1_5
+            "Version one point five!" "audio/song_select_folder_version_1_5.wav" 1000.0 Neutral
+
+        song_select_folder_version_2
+            "Version two!" "audio/song_select_folder_version_2.wav" 1000.0 Neutral
+
+        song_select_folder_version_2_5
+            "Version two point five!" "audio/song_select_folder_version_2_5.wav" 1000.0 Neutral
+
+        song_select_folder_version_3
+            "Version three!" "audio/song_select_folder_version_3.wav" 1000.0 Neutral
+
+        song_select_folder_version_saturn
+            "SATURN!" "audio/song_select_folder_version_saturn.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_blank
+            "Blank!" "audio/song_select_folder_alphabet_blank.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_a
+            "A Row!" "audio/song_select_folder_alphabet_row_a.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_ka
+            "Ka Row!" "audio/song_select_folder_alphabet_row_ka.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_sa
+            "Sa Row!" "audio/song_select_folder_alphabet_row_sa.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_ta
+            "Ta Row!" "audio/song_select_folder_alphabet_row_ta.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_na
+            "Na Row!" "audio/song_select_folder_alphabet_row_na.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_ha
+            "Ha Row!" "audio/song_select_folder_alphabet_row_ha.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_ma
+            "Ma Row!" "audio/song_select_folder_alphabet_row_ma.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_ya
+            "Ya Row!" "audio/song_select_folder_alphabet_row_ya.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_ra
+            "La Row!" "audio/song_select_folder_alphabet_row_ra.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_row_wa
+            "Wa Row!" "audio/song_select_folder_alphabet_row_wa.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_range_a_d
+            "Letters A through D!" "audio/song_select_folder_alphabet_range_a_d.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_range_e_h
+            "Letters E through H!" "audio/song_select_folder_alphabet_range_e_h.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_range_i_l
+            "Letters I through L!" "audio/song_select_folder_alphabet_range_i_l.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_range_m_p
+            "Letters M through P!" "audio/song_select_folder_alphabet_range_m_p.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_range_q_t
+            "Letters Q through T!" "audio/song_select_folder_alphabet_range_q_t.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_range_u_z
+            "Letters U through Z!" "audio/song_select_folder_alphabet_range_u_z.wav" 1000.0 Neutral
+
+        song_select_folder_alphabet_symbol
+            "Symbols!" "audio/song_select_folder_alphabet_symbol.wav" 1000.0 Neutral
+
+        song_select_folder_cleartype_none
+            "Unplayed!" "audio/song_select_folder_cleartype_none.wav" 1000.0 Neutral
+
+        song_select_folder_cleartype_failed
+            "Failed!" "audio/song_select_folder_cleartype_failed.wav" 1000.0 Neutral
+
+        song_select_folder_cleartype_clear
+            "Cleared!" "audio/song_select_folder_cleartype_clear.wav" 1000.0 Neutral
+
+        song_select_folder_cleartype_missless
+            "Missless!" "audio/song_select_folder_cleartype_missless.wav" 1000.0 Neutral
+
+        song_select_folder_cleartype_fullcombo
+            "Full Combo!" "audio/song_select_folder_cleartype_fullcombo.wav" 1000.0 Neutral
+
+        song_select_folder_cleartype_allmarvelous
+            "All Marvelous!" "audio/song_select_folder_cleartype_allmarvelous.wav" 1000.0 Neutral
+
+        song_select_folder_all
+            "All Songs!" "audio/song_select_folder_all.wav" 1000.0 Neutral
+
+        song_select_folder_worldsend_1
+            "World's End - one star!" "audio/song_select_folder_worldsend_1.wav" 1000.0 Neutral
+
+        song_select_folder_worldsend_2
+            "World's End - two stars!" "audio/song_select_folder_worldsend_2.wav" 1000.0 Neutral
+
+        song_select_folder_worldsend_3
+            "World's End - three stars!" "audio/song_select_folder_worldsend_3.wav" 1000.0 Neutral
+
+        song_select_folder_worldsend_4
+            "World's End - four stars!" "audio/song_select_folder_worldsend_4.wav" 1000.0 Neutral
+
+        song_select_folder_worldsend_5
+            "World's End - five stars!" "audio/song_select_folder_worldsend_5.wav" 1000.0 Neutral
+
+        song_select_folder_worldsend
+            "World's End!" "audio/song_select_folder_worldsend.wav" 1000.0 Neutral
+
+        song_select_folder_favorites
+            "Favorites!" "audio/song_select_folder_favorites.wav" 1000.0 Neutral
+
+        song_select_folder_favorites_worldsend
+            "Favorites - World's End!" "audio/song_select_folder_favorites_worldsend.wav" 1000.0 Neutral
+
+        song_select_song_sort_default
+            "Default sorting!" "audio/song_select_song_sort_default.wav" 1000.0 Neutral
+
+        song_select_song_sort_level
+            "Sorting by level!" "audio/song_select_song_sort_level.wav" 1000.0 Neutral
+
+        song_select_song_sort_score
+            "Sorting by score!" "audio/song_select_song_sort_score.wav" 1000.0 Neutral
+
+        song_select_song_sort_cleartype
+            "Sorting by clear type!" "audio/song_select_song_sort_cleartype.wav" 1000.0 Neutral
+
+        song_select_song_sort_title
+            "Sorting by title!" "audio/song_select_song_sort_title.wav" 1000.0 Neutral
+
+        song_select_song_sort_artist
+            "Sorting by artist!" "audio/song_select_song_sort_artist.wav" 1000.0 Neutral
+
+        song_select_song_sort_notesdesigner
+            "Sorting by notes designer!" "audio/song_select_song_sort_notesdesigner.wav" 1000.0 Neutral
+
+        song_select_song_sort_tempo
+            "Sorting by tempo!" "audio/song_select_song_sort_tempo.wav" 1000.0 Neutral
+
+        song_select_song_timeup
+            "Time has run out. For now, let's play this song." "audio/song_select_song_timeup.wav" 1000.0 Neutral
+
+        song_select_finalcheck_greet
+            "Press "OK" when you're ready to go. You can also make adjustments to your settings if you need to." "audio/song_select_finalcheck_greet_0.wav" 1000.0 Amazed
+            "Press "OK" when you're ready to go. Now's the time if you want to adjust your settings."            "audio/song_select_finalcheck_greet_1.wav" 1000.0 Amazed
+
+        song_select_finalcheck_timeup
+            "Time has run out. Let's get going, now!" "audio/song_select_finalcheck_timeup.wav" 1000.0 Surprised
+
+        song_select_finalcheck_start
+            "Now, give it your all!"               "audio/song_select_finalcheck_start_0.wav" 1000.0 Neutral
+            "Give it your best, I believe in you!" "audio/song_select_finalcheck_start_1.wav" 1000.0 Neutral
+            "Now show me your power!"              "audio/song_select_finalcheck_start_2.wav" 1000.0 Neutral
+
+        song_select_timeup_empty_folder
+            "This folder is empty. I'll select one for you that has some songs..." "audio/song_select_timeup_empty_folder.wav" 1000.0 Neutral
+
+        song_select_timeup_no_chart
+            "This song has no charts. I'll select one for you that does..." "audio/song_select_timeup_no_chart.wav" 1000.0 Neutral
+
+        stageup_select_greet
+            "Pick a Stage to challenge." "audio/stageup_select_greet.wav" 1000.0 Neutral
+
+        stageup_select_explanation
+            "Welcome to Stage-Up. Is this your first time? Stage-Up is a place to truly prove yourself. The songs you play will be pre-determined." "audio/stageup_select_explanation.wav" 1000.0 Neutral
+
+        stageup_song_1
+            "Stage Up! This is your first song. Make any adjustments to your settings, if you need to. Once you're ready, press "OK"!" "audio/stageup_song_1.wav" 1000.0 Grinning
+
+        stageup_song_2
+            "Stage Up! This is your second song. Make any adjustments to your settings, if you need to. Once you're ready, press "OK"!" "audio/stageup_song_2.wav" 1000.0 Grinning
+
+        stageup_song_3
+            "Stage Up! This is your final song. Make any adjustments to your settings, if you need to. Once you're ready, press "OK"!" "audio/stageup_song_3.wav" 1000.0 Grinning
+
+        stageup_start
+            "Alright, let's go! Best of luck to you." "audio/stageup_start_0.wav" 1000.0 Laughing
+            "I'm ready, are you?~"                    "audio/stageup_start_1.wav" 1000.0 Smiling
+
+        stageup_timeup
+            "Time's run out. For now, let's play this Stage." "audio/stageup_timeup.wav" 1000.0 Neutral
+
+        stageup_clear
+            "Stage cleared!!! That was delightful. I hope to see you again!" "audio/stageup_clear.wav" 1000.0 Neutral
+
+        settings_mute
+            "How dare you silence me! How insulting..."                                           "audio/settings_mute_0.wav" 1000.0 Angry
+            "What a shame... I'll be quiet, then."                                                "audio/settings_mute_1.wav" 1000.0 Troubled
+            "You dare to silence a deity!? How bold... But I will oblige, if it makes you Smiling." "audio/settings_mute_2.wav" 1000.0 Angry
+
+        gameplay_cheer_1
+            "Hm~!"   "audio/gameplay_cheer_1_0.wav" 1000.0 Neutral
+            "Nice~!" "audio/gameplay_cheer_1_1.wav" 1000.0 Neutral
+
+        gameplay_cheer_2
+            "Great!"   "audio/gameplay_cheer_2_0.wav" 1000.0 Neutral
+            "Awesome!" "audio/gameplay_cheer_2_1.wav" 1000.0 Neutral
+
+        gameplay_cheer_3
+            "Wonderful~!!"  "audio/gameplay_cheer_3_0.wav" 1000.0 Neutral
+            "Delightful~!!" "audio/gameplay_cheer_3_1.wav" 1000.0 Neutral
+
+        gameplay_cheer_clear
+            "This is it! The final stretch~!" "audio/gameplay_cheer_clear_0.wav" 1000.0 Neutral
+            "You got it! Just a bit more..!"  "audio/gameplay_cheer_clear_1.wav" 1000.0 Neutral
+
+        gameplay_cheer_clear_loss
+            "Come on, you can do it!"     "audio/gameplay_cheer_clear_loss_0.wav" 1000.0 Neutral
+            "Focus! You're almost there!" "audio/gameplay_cheer_clear_loss_1.wav" 1000.0 Neutral
+
+        gameplay_clear_1
+            "Clear!" "audio/gameplay_clear_1.wav" 1000.0 Neutral
+
+        gameplay_clear_2
+            "Clear!!" "audio/gameplay_clear_2.wav" 1000.0 Neutral
+
+        gameplay_clear_3
+            "Clear!!!" "audio/gameplay_clear_3.wav" 1000.0 Neutral
+
+        gameplay_missless
+            "Missless!" "audio/gameplay_missless.wav" 1000.0 Neutral
+
+        gameplay_fullcombo
+            "Full Combo!" "audio/gameplay_fullcombo.wav" 1000.0 Neutral
+
+        gameplay_allmarvelous
+            "ALL MARVELOUS!" "audio/gameplay_allmarvelous.wav" 1000.0 Neutral
+
+        gameplay_new_record
+            "New Record!" "audio/gameplay_new_record.wav" 1000.0 Neutral
+
+        gameplay_result_rate_d
+            "Rate... D!" "audio/gameplay_result_rate_d.wav" 1000.0 Neutral
+
+        gameplay_result_rate_c
+            "Rate... C!" "audio/gameplay_result_rate_c.wav" 1000.0 Neutral
+
+        gameplay_result_rate_b
+            "Rate... B!" "audio/gameplay_result_rate_b.wav" 1000.0 Neutral
+
+        gameplay_result_rate_a
+            "Rate... A!" "audio/gameplay_result_rate_a.wav" 1000.0 Neutral
+
+        gameplay_result_rate_aa
+            "Rate... double-A!" "audio/gameplay_result_rate_aa.wav" 1000.0 Neutral
+
+        gameplay_result_rate_aaa
+            "Rate... triple-A!" "audio/gameplay_result_rate_aaa.wav" 1000.0 Neutral
+
+        gameplay_result_rate_s
+            "Rate... S!" "audio/gameplay_result_rate_s.wav" 1000.0 Neutral
+
+        gameplay_result_rate_s_plus
+            "Rate... S plus!" "audio/gameplay_result_rate_s_plus.wav" 1000.0 Neutral
+
+        gameplay_result_rate_ss
+            "Rate... double-S!" "audio/gameplay_result_rate_ss.wav" 1000.0 Neutral
+
+        gameplay_result_rate_ss_plus
+            "Rate... double-S plus!" "audio/gameplay_result_rate_ss_plus.wav" 1000.0 Neutral
+
+        gameplay_result_rate_sss
+            "Rate... triple-S!" "audio/gameplay_result_rate_sss.wav" 1000.0 Neutral
+
+        gameplay_result_rate_sss_plus
+            "Rate... triple-S plus!" "audio/gameplay_result_rate_sss_plus.wav" 1000.0 Neutral
+
+        gameplay_result_rate_master
+            "Rate... MASTER!" "audio/gameplay_result_rate_master.wav" 1000.0 Neutral
+
+        gameplay_result_rate_d_reaction
+            "You... didn't play at all, did you... hm." "audio/gameplay_result_rate_d_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_c_reaction
+            "Ah. Thats... not very good." "audio/gameplay_result_rate_c_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_b_reaction
+            "Ah well... I'm sure you could do better than that.." "audio/gameplay_result_rate_b_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_a_reaction
+            "You've still got a ways to go." "audio/gameplay_result_rate_a_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_aa_reaction
+            "Come on, you can do better!" "audio/gameplay_result_rate_aa_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_aaa_reaction
+            "You're getting the hang of it!" "audio/gameplay_result_rate_aaa_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_s_reaction
+            "Good score! Show me more!" "audio/gameplay_result_rate_s_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_s_plus_reaction
+            "Great score! I knew I could count on you!" "audio/gameplay_result_rate_s_plus_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_ss_reaction
+            "Awesome score! Come on, push just a bit higher!" "audio/gameplay_result_rate_ss_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_ss_plus_reaction
+            "Fantastic score! You've really got it now, haven't you!" "audio/gameplay_result_rate_ss_plus_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_sss_reaction
+            "You're almost there, I believe in you!" "audio/gameplay_result_rate_sss_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_sss_plus_reaction
+            "Amazing! What a wonderful score...!" "audio/gameplay_result_rate_sss_plus_reaction.wav" 1000.0 Neutral
+
+        gameplay_result_rate_master_reaction
+            "Incredible work! I'm beyond proud of you."      "audio/gameplay_result_rate_master_reaction_0.wav" 1000.0 Neutral
+            "Truly divine, I only expect the best from you!" "audio/gameplay_result_rate_master_reaction_1.wav" 1000.0 Neutral
+
+        summary_greet
+            "Here are your results!" "audio/summary_greet.wav" 1000.0 Neutral
+
+        summary_level_up
+            "Level Up!" "audio/summary_level_up.wav" 1000.0 Neutral
+
+        summary_item_get
+            "I've got something for you~!" "audio/summary_item_get_0.wav" 1000.0 Neutral
+            "I'd like you to have this!"   "audio/summary_item_get_1.wav" 1000.0 Neutral
+            "I got you an item!"           "audio/summary_item_get_2.wav" 1000.0 Neutral
+            "Ooh, what is it~?"            "audio/summary_item_get_3.wav" 1000.0 Neutral
+
+        seeyou_standard_bad
+            "Oh dear... let's give that another go, shall we? Regardless, thank you for playing!" "audio/seeyou_standard_bad.wav" 1000.0 Neutral
+
+        seeyou_standard_neutral
+            "Thank you for playing! I had fun today."       "audio/seeyou_standard_neutral_0.wav" 1000.0 Neutral
+            "Thank you for playing! Let's play again soon~" "audio/seeyou_standard_neutral_1.wav" 1000.0 Neutral
+
+        seeyou_standard_good
+            "You did amazing today! I'm glad I get to see you improve." "audio/seeyou_standard_good.wav" 1000.0 Neutral
+
+        seeyou_stageup_failed
+            "Let's try again! I won't let you give up just yet!" "audio/seeyou_stageup_failed.wav" 1000.0 Neutral
+
+        seeyou_stageup_clear
+            "Congratulations! I knew you could do it!" "audio/seeyou_stageup_clear.wav" 1000.0 Neutral
+
+        timer_warning
+            "Watch the time, ten seconds!" "audio/timer_warning.wav" 1000.0 Troubled
+
+        myroom_greet
+            "Welcome to "My Room"~! Here you can change your settings, and check on your progress."    "audio/myroom_greet_0.wav" 1000.0 Neutral
+            "Welcome to "My Room"~! Check out your progress, and try some new cosmetics, if you like!" "audio/myroom_greet_1.wav" 1000.0 Neutral
+
+        myroom_navigator_change
+            "Thank you. It's an honour to be your guide." "audio/myroom_navigator_change_0.wav" 1000.0 Laughing
+            "Want me back? Aheh.. any time, love~"        "audio/myroom_navigator_change_1.wav" 1000.0 Laughing
+            "Thank you for letting me accompany you..!"   "audio/myroom_navigator_change_2.wav" 1000.0 Laughing
+            "I've been awaiting you. Let's go!"           "audio/myroom_navigator_change_3.wav" 1000.0 Laughing
+
+        myroom_continue
+            "Shall we keep going?" "audio/myroom_continue.wav" 1000.0 Neutral
+
+        myroom_timeup
+            "Time's up, let's head out!" "audio/myroom_timeup.wav" 1000.0 Neutral
+
+        tutorial_greet
+            "Alright, I'm going to give you a lesson about SATURN. You better pay attention!" "audio/tutorial_greet.wav" 1000.0 Amazed
+
+        tutorial_console
+            "The glowing device in front of you is called the SATURN console. You'll be using it to play." "audio/tutorial_console.wav" 1000.0 Amazed
+
+        tutorial_note
+            "Now, let's get into Notes!" "audio/tutorial_note.wav" 1000.0 Amazed
+
+        tutorial_note_touch_1
+            "First up are Touch notes. When these notes cross the Judgement Line, touch the SATURN console." "audio/tutorial_note_touch_1.wav" 1000.0 Amazed
+
+        tutorial_note_touch_2
+            "The size of notes can vary, but you can touch anywhere within their area. It doesn't matter." "audio/tutorial_note_touch_2.wav" 1000.0 Amazed
+
+        tutorial_note_touch_player_turn
+            "Now it's your turn!" "audio/tutorial_note_touch_player_turn.wav" 1000.0 Laughing
+
+        tutorial_note_touch_judge_good
+            "Nicely done." "audio/tutorial_note_touch_judge_good.wav" 1000.0 Amazed
+
+        tutorial_note_touch_judge_bad
+            "Not even one..? Oh dear... you have a long way to go." "audio/tutorial_note_touch_judge_bad.wav" 1000.0 Surprised
+
+        tutorial_note_hold_1
+            "Next up are Hold notes. Touch and hold onto them until they finish. You don't need to release them at the end. It's fine to keep holding down." "audio/tutorial_note_hold_1.wav" 1000.0 Amazed
+
+        tutorial_note_hold_2
+            "They may move around, so be sure to follow the movement with your hands!" "audio/tutorial_note_hold_2.wav" 1000.0 Amazed
+
+        tutorial_note_hold_player_turn
+            "Alright, it's your turn now!" "audio/tutorial_note_hold_player_turn.wav" 1000.0 Laughing
+
+        tutorial_note_hold_judge_good
+            "That's it~! You're a natural." "audio/tutorial_note_hold_judge_good.wav" 1000.0 Amazed
+
+        tutorial_note_hold_judge_bad
+            "Ah well..." "audio/tutorial_note_hold_judge_bad.wav" 1000.0 Troubled
+
+        tutorial_note_chain_1
+            "Next are Chain Notes. They look similar to Touch Notes, don't they?" "audio/tutorial_note_chain_1.wav" 1000.0 Amazed
+
+        tutorial_note_chain_2
+            "They often show up in a continuous stream. You don't need to touch them individually, simply press and hold through them!" "audio/tutorial_note_chain_2.wav" 1000.0 Amazed
+
+        tutorial_note_chain_player_turn
+            "You might be overwhelmed at first, but it's easier than it looks, just give it a try!" "audio/tutorial_note_chain_player_turn.wav" 1000.0 Laughing
+
+        tutorial_note_chain_judge_good
+            "Yes! That's it~!" "audio/tutorial_note_chain_judge_good.wav" 1000.0 Amazed
+
+        tutorial_note_chain_judge_bad
+            "This is starting to get ridiculous..." "audio/tutorial_note_chain_judge_bad.wav" 1000.0 Troubled
+
+        tutorial_note_slide_snap
+            "And last are Slide Notes and Snap Notes. I'll explain them all in one go!" "audio/tutorial_note_slide_snap.wav" 1000.0 Amazed
+
+        tutorial_note_slide_snap_1
+            "These are Slide Notes. When they approach, slide your hand across the SATURN console in the direction of the arrows." "audio/tutorial_note_slide_snap_1.wav" 1000.0 Amazed
+
+        tutorial_note_slide_snap_2
+            "There's also a Note that goes in the opposite direction, but it works the same way. It might be easier to remember them by color, since the color always matches the direction." "audio/tutorial_note_slide_snap_2.wav" 1000.0 Amazed
+
+        tutorial_note_slide_snap_3
+            "And these are Snap Notes. They function just like Slide Notes." "audio/tutorial_note_slide_snap_3.wav" 1000.0 Amazed
+
+        tutorial_note_slide_snap_4
+            "When a blue one approaches, slide toward yourself on the SATURN console. The red ones are the opposite, for those, slide towards the screen." "audio/tutorial_note_slide_snap_4.wav" 1000.0 Amazed
+
+        tutorial_note_slide_snap_player_turn
+            "Let's practice them all together!" "audio/tutorial_note_slide_snap_player_turn.wav" 1000.0 Laughing
+
+        tutorial_note_slide_snap_judge_good
+            "Truly divine~!" "audio/tutorial_note_slide_snap_judge_good.wav" 1000.0 Amazed
+
+        tutorial_note_slide_snap_judge_bad
+            "You're not listening to a word I say, are you..?!" "audio/tutorial_note_slide_snap_judge_bad.wav" 1000.0 Angry
+
+        tutorial_clear_gauge
+            "There is also a clear gauge you should know about. It'll increase as you play." "audio/tutorial_clear_gauge.wav" 1000.0 Amazed
+
+        tutorial_clear_threshold
+            "Once the gauge crosses this line, you'll clear the song!" "audio/tutorial_clear_threshold.wav" 1000.0 Amazed
+
+        tutorial_clear_nofail
+            "But even if you don't clear, it won't be game over!" "audio/tutorial_clear_nofail.wav" 1000.0 Amazed
+
+        tutorial_goodbye
+            "Alright, now it's time to try the real thing! Give it your best~!" "audio/tutorial_goodbye.wav" 1000.0 Grinning

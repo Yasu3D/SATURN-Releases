@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_14
+@NAME  DEEP YELLOW
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFF7F000
+@COLOR_B  FFFFB400
+@COLOR_C  FFFAF084
+@LED_A    FF959145
+@LED_B    FF957845
+@LED_C    FFE8E2AC

@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_07
+@NAME  TRICOLOR
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FF1F68FF
+@COLOR_B  FFFF4344
+@COLOR_C  FFFFC3C3
+@LED_A    FF455595
+@LED_B    FF954545
+@LED_C    FF957070

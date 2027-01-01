@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_09
+@NAME  DEEP PURPLE
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FF8535B5
+@COLOR_B  FF43005B
+@COLOR_C  FFA735B5
+@LED_A    FF8535B5
+@LED_B    FF43005B
+@LED_C    FF9235B5

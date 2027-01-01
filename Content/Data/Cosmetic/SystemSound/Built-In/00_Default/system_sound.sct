@@ -1,0 +1,57 @@
+@SCT_VERSION    2
+@TYPE           SystemSound
+
+@ID             default_00
+@NAME           SATURN
+
+@AUTHOR         
+@DESCRIPTION    The default System Sounds for SATURN.
+@RARITY         0
+
+@ARTIST  DeBisco, yasu3d
+
+@ALERT_BAD   audio/alert_bad.wav
+@ALERT_GOOD  audio/alert_good.wav
+
+@LOGIN               audio/login.wav
+@LOGIN_CARD_SUCCESS  audio/login_card_success.wav
+@LOGIN_CARD_ERROR    audio/login_card_error.wav
+
+@CYCLE_MODE    audio/cycle_mode.wav
+@CYCLE_FOLDER  audio/cycle_folder.wav
+@CYCLE_SONG    audio/cycle_song.wav
+@CYCLE_OPTION  audio/cycle_option.wav
+
+@SELECT_OK              audio/select_ok.wav
+@SELECT_BACK            audio/select_back.wav
+@SELECT_DENIED          audio/select_denied.wav
+@SELECT_DECIDE          audio/select_decide.wav
+@SELECT_PREVIEW_SONG    audio/select_preview_song.wav
+@SELECT_START_SONG      audio/select_start_song.wav
+@SELECT_START_SONG_ALT  audio/select_start_song_alt.wav
+
+@FAVORITE_ADD     audio/favorite_add.wav
+@FAVORITE_REMOVE  audio/favorite_remove.wav
+
+@LEVELUP_COUNT      audio/levelup_count.wav
+@LEVELUP_COUNT_END  audio/levelup_count_end.wav
+
+@GATE_COUNT      audio/gate_count.wav
+@GATE_COUNT_END  audio/gate_count_end.wav
+
+@ITEM_GET       audio/item_get.wav
+@STAGEUP_CLEAR  audio/stageup_clear.wav
+
+@RESULT_SCORE_COUNT      audio/result_score_count.wav
+@RESULT_SCORE_COUNT_END  audio/result_score_count_end.wav
+@RESULT_RATE_BAD         audio/result_rate_bad.wav
+@RESULT_RATE_GOOD        audio/result_rate_good.wav
+
+@RHYTHM_GAME_READY          audio/rhythm_game_ready.wav
+@RHYTHM_GAME_FAIL           audio/rhythm_game_fail.wav
+@RHYTHM_GAME_CLEAR          audio/rhythm_game_clear.wav
+@RHYTHM_GAME_SPECIAL_CLEAR  audio/rhythm_game_special_clear.wav
+
+@TIMER_WARNING    audio/timer_warning.wav
+@TEXTBOX_APPEAR   audio/textbox_appear.wav
+@WINDMILL_SWITCH  audio/windmill_switch.wav

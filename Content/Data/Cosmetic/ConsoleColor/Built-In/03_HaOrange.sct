@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_03
+@NAME  HA ORANGE
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFFF661D
+@COLOR_B  FFFFC200
+@COLOR_C  FFFFE5BC
+@LED_A    FF95583A
+@LED_B    FF957345
+@LED_C    FF958750

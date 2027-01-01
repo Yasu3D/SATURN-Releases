@@ -1,0 +1,52 @@
+# Generated with SaturnEdit v1.0.2.1
+@SAT_VERSION        3
+
+@ID                 SATec6fd4c4-98e8-458c-8ad7-6ee4a0cc2b60
+@TITLE              Stage-Up Song 3
+@READING            ＳＴＡＧＥＵＰＳＯＮＧ３
+@ARTIST             
+@BPM_MESSAGE        120
+
+@REVISION           
+@NOTES_DESIGNER     SATURN
+@DIFFICULTY         EXPERT
+@LEVEL              3.0
+@CLEAR              0.80
+
+@PREVIEW_BEGIN      0   0   
+@PREVIEW_END        4   0   
+@BACKGROUND         AUTO
+
+@JACKET             jacket.png
+@AUDIO              
+@VIDEO              
+@AUDIO_OFFSET       0.000000
+@VIDEO_OFFSET       0.000000
+
+@END                3   0   
+
+@TUTORIAL           FALSE
+@AUTO_READING       TRUE
+@AUTO_BPM_MSG       TRUE
+@AUTO_CLEAR         TRUE
+@AUTO_END           TRUE
+
+@BOOKMARKS
+
+@EVENTS
+TEMPO     0    0     120.000000
+METRE     0    0       4      4
+
+@LANE
+SHOW  X   0    0    15   60  
+
+@LAYER Main Layer
+SNFWD _ _ 1    0    45   15  
+SNBWD _ _ 1    240  30   15  
+SNFWD _ _ 1    480  45   15  
+SNBWD _ _ 1    720  30   15  
+SNFWD _ _ 1    960  45   15  
+SNBWD _ _ 1    1200 30   15  
+SNFWD _ _ 1    1440 45   15  
+SNBWD _ _ 1    1680 30   15  
+SNFWD _ _ 2    0    45   15  

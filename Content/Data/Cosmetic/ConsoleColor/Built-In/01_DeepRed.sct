@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_01
+@NAME  DEEP RED
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFFF0000
+@COLOR_B  FFBC0000
+@COLOR_C  FFF67575
+@LED_A    FF953030
+@LED_B    FF590000
+@LED_C    FF896363

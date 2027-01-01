@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_20
+@NAME  TROPICAL
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFFFE500
+@COLOR_B  FF00C4FF
+@COLOR_C  FFFE7B00
+@LED_A    FFF6CD88
+@LED_B    FFACC8DC
+@LED_C    FFFEA683

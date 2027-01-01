@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_16
+@NAME  NATURE
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFAFE221
+@COLOR_B  FF34ECE1
+@COLOR_C  FFFF8E43
+@LED_A    FF91D500
+@LED_B    FF3BBBB3
+@LED_C    FFF6B075

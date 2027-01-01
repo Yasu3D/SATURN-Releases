@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_10
+@NAME  FIRE RED
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFFF9500
+@COLOR_B  FFFF3000
+@COLOR_C  FFFFCAAA
+@LED_A    FFFF9500
+@LED_B    FFD32500
+@LED_C    FFF2B892

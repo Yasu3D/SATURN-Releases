@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_19
+@NAME  GOLD YELLOW
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFFAF084
+@COLOR_B  FFF7F000
+@COLOR_C  FFFFB400
+@LED_A    FFE8E2AC
+@LED_B    FF959145
+@LED_C    FF957845

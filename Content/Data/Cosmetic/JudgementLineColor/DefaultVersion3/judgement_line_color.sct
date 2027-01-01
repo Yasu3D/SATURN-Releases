@@ -1,0 +1,17 @@
+@SCT_VERSION  2
+@TYPE         JudgementLineColor
+
+@ID    default_02
+@NAME  DEFAULT (VER. 3)
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN judgement line color.
+@RARITY       0
+
+@IMAGE_PATH  gradient.png
+
+@SESSION_INFO_COLOR    FFF765B5
+@TOP_LABEL_COLOR       FFB55508
+@TOP_OVER_BEST_COLOR   FFFFA600
+@TOP_UNDER_BEST_COLOR  FFA0433D
+@TITLE_COLOR           FFF765B5

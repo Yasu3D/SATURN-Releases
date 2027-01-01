@@ -1,0 +1,190 @@
+@SCT_VERSION  2
+@TYPE         Navigator
+
+@ID    default_01
+@NAME  No Navigator
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default Navigator in SATURN.
+@RARITY       0
+
+@ARTIST          
+@VOICE           
+
+@SIZE            0    0   
+@OFFSET          0    0   
+@MARGIN          0    0    0    0   
+
+@BLINK_INTERVAL  2000.000000
+@BLINK_DURATION  250.000000
+
+@NOISY           FALSE
+
+@TEXTURES
+    icon  icon.png
+
+@WRITING  
+    en-US
+        attract_title_call
+            "SATURN!" "" 2000.0 Neutral
+
+        welcome_login_scancard
+            "Scan your card, if you're able to." "" 2000.0 Neutral
+
+        welcome_login_card_ok
+            "Scan Success!" "" 2000.0 Neutral
+
+        welcome_login_card_error
+            "Scan Failed." "" 2000.0 Neutral
+
+        welcome_login_card_new
+            "This is a new card. What would you like to do with it?" "" 2000.0 Neutral
+
+        welcome_login_card_known
+            "Nice to meet you." "" 2000.0 Neutral
+
+        welcome_profile_new_name
+            "Please choose a name. You can change it again at any time." "" 2000.0 Neutral
+
+        welcome_profile_new_datacreated
+            "I've created your data." "" 2000.0 Neutral
+
+        welcome_profile_select
+            "Please choose a profile." "" 2000.0 Neutral
+
+        welcome_profile_link
+            "Please choose a profile to link your card to." "" 2000.0 Neutral
+
+        welcome_greet_new_greeting
+            "Welcome to the world of SATURN." "" 2000.0 Neutral
+
+        welcome_greet_new_introduction
+            "" "" 0.0 Neutral
+
+        welcome_greet_new_tutorial
+            "Would you like to play the Tutorial?" "" 2000.0 Neutral
+
+        welcome_greet_known
+            "Welcome back." "" 2000.0 Neutral
+
+        welcome_greet_known_inactive
+            "Welcome back." "" 2000.0 Neutral
+
+        welcome_greet_continue
+            "Continuing Session." "" 2000.0 Neutral
+
+        welcome_greet_continue_often
+            "Continuing Session." "" 2000.0 Neutral
+
+        stageup_select_explanation
+            "Welcome to Stage-Up." "" 2000.0 Neutral
+
+        stageup_select_greet
+            "Choose the Stage to play." "" 2000.0 Neutral
+
+        seeyou_standard_bad
+            "Thank you for playing." "" 2000.0 Neutral
+
+        seeyou_standard_neutral
+            "Thank you for playing." "" 2000.0 Neutral
+
+        seeyou_standard_good
+            "Thank you for playing." "" 2000.0 Neutral
+
+        seeyou_stageup_failed
+            "Thank you for playing." "" 2000.0 Neutral
+
+        seeyou_stageup_clear
+            "Thank you for playing." "" 2000.0 Neutral
+
+        tutorial_greet
+            "This is the tutorial for SATURN." "" 2000.0 Neutral
+
+        tutorial_console
+            "The glowing device in front of you is called the SATURN console. You'll be using it to play." "" 2000.0 Neutral
+
+        tutorial_note
+            "Notes." "" 2000.0 Neutral
+
+        tutorial_note_touch_1
+            "Touch Notes. When these notes cross the Judgement Line, touch the SATURN console." "" 2000.0 Neutral
+
+        tutorial_note_touch_2
+            "The size of notes can vary, but you can touch anywhere within their area. It doesn't matter." "" 2000.0 Neutral
+
+        tutorial_note_touch_player_turn
+            "Your turn." "" 2000.0 Neutral
+
+        tutorial_note_touch_judge_good
+            "Good." "" 2000.0 Neutral
+
+        tutorial_note_touch_judge_bad
+            "Not good." "" 2000.0 Neutral
+
+        tutorial_note_hold_1
+            "Next up are Hold Notes. Touch and hold onto them until they finish. You don't need to release them at the end, it's fine to keep holding down." "" 2000.0 Neutral
+
+        tutorial_note_hold_2
+            "They may move around, so be sure to follow the movement with your hands." "" 2000.0 Neutral
+
+        tutorial_note_hold_player_turn
+            "Your turn." "" 2000.0 Neutral
+
+        tutorial_note_hold_judge_good
+            "Good." "" 2000.0 Neutral
+
+        tutorial_note_hold_judge_bad
+            "Not good." "" 2000.0 Neutral
+
+        tutorial_note_chain_1
+            "Next are Chain Notes. They look similar to Touch Notes, right?" "" 2000.0 Neutral
+
+        tutorial_note_chain_2
+            "They often show up in a continuous stream. You don't need to touch them individually, simply press and hold through them." "" 2000.0 Neutral
+
+        tutorial_note_chain_player_turn
+            "Your turn." "" 2000.0 Neutral
+
+        tutorial_note_chain_judge_good
+            "Good." "" 2000.0 Neutral
+
+        tutorial_note_chain_judge_bad
+            "Not good." "" 2000.0 Neutral
+
+        tutorial_note_slide_snap
+            "And last are Slide Notes and Snap Notes." "" 2000.0 Neutral
+
+        tutorial_note_slide_snap_1
+            "These are Slide Notes. When they approach, slide your hand across the SATURN console in the direction of the arrows." "" 2000.0 Neutral
+
+        tutorial_note_slide_snap_2
+            "There's also a Note that goes in the opposite direction, but it works the same way. It might be easier to remember them by color, since the color always matches the direction." "" 2000.0 Neutral
+
+        tutorial_note_slide_snap_3
+            "And these are Snap Notes. They function just like Slide Notes." "" 2000.0 Neutral
+
+        tutorial_note_slide_snap_4
+            "When a blue one approaches, slide toward yourself on the SATURN console. The red ones are the opposite, for those slide towards the screen." "" 2000.0 Neutral
+
+        tutorial_note_slide_snap_player_turn
+            "Your turn." "" 2000.0 Neutral
+
+        tutorial_note_slide_snap_judge_good
+            "Good." "" 2000.0 Neutral
+
+        tutorial_note_slide_snap_judge_bad
+            "Not good." "" 2000.0 Neutral
+
+        tutorial_clear_gauge
+            "There's also a clear gauge you should know about. It'll increase as you play." "" 2000.0 Neutral
+
+        tutorial_clear_threshold
+            "Once the gauge crosses this line, you'll clear the song." "" 2000.0 Neutral
+
+        tutorial_clear_nofail
+            "But even if you don't clear, it won't be game over." "" 2000.0 Neutral
+
+        tutorial_goodbye
+            "That concludes the tutorial. Have fun!" "" 2000.0 Neutral
+
+

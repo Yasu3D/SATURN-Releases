@@ -1,0 +1,192 @@
+# Generated with SaturnEdit v1.0.2.1
+@SAT_VERSION        3
+
+@ID                 SAT9847b7cd-e353-41f1-a536-2edb70abbecf
+@TITLE              Note Gallery
+@READING            ＮＯＴＥＧＡＬＬＥＲＹ
+@ARTIST             
+@BPM_MESSAGE        120
+
+@REVISION           
+@NOTES_DESIGNER     SATURN
+@DIFFICULTY         NORMAL
+@LEVEL              1.0
+@CLEAR              0.45
+
+@PREVIEW_BEGIN      0   0   
+@PREVIEW_END        4   0   
+@BACKGROUND         AUTO
+
+@JACKET             jacket.png
+@AUDIO              
+@VIDEO              
+@AUDIO_OFFSET       0.000000
+@VIDEO_OFFSET       0.000000
+
+@END                35  0   
+
+@TUTORIAL           FALSE
+@AUTO_READING       TRUE
+@AUTO_BPM_MSG       TRUE
+@AUTO_CLEAR         TRUE
+@AUTO_END           FALSE
+
+@BOOKMARKS
+
+@EVENTS
+TEMPO     0    0     120.000000
+METRE     0    0       4      4
+
+@LANE
+SHOW  X   0    0    15   60  
+HIDE  X   31   480  15   60  
+SHOW  X   31   960  15   60  
+HIDE  O   31   1440 15   60  
+SHOW  O   32   0    15   60  
+HIDE  >   32   480  15   60  
+SHOW  >   32   960  15   60  
+HIDE  <   32   1440 15   60  
+SHOW  <   33   0    15   60  
+HIDE  !   33   480  15   60  
+SHOW  !   33   960  15   60  
+
+@LAYER Main Layer
+TOUCH _ _ 1    0    45   5   
+TOUCH _ _ 1    480  45   10  
+TOUCH _ _ 1    960  45   15  
+TOUCH _ _ 1    1440 45   20  
+TOUCH _ _ 2    0    45   25  
+TOUCH _ _ 2    480  45   30  
+TOUCH _ _ 2    960  45   35  
+TOUCH _ _ 2    1440 45   40  
+TOUCH _ _ 3    0    45   45  
+TOUCH _ _ 3    480  45   50  
+TOUCH _ _ 3    960  45   55  
+TOUCH _ _ 3    1440 45   60  
+CHAIN _ _ 4    0    45   5   
+CHAIN _ _ 4    480  45   10  
+CHAIN _ _ 4    960  45   15  
+CHAIN _ _ 4    1440 45   20  
+CHAIN _ _ 5    0    45   25  
+CHAIN _ _ 5    480  45   30  
+CHAIN _ _ 5    960  45   35  
+CHAIN _ _ 5    1440 45   40  
+CHAIN _ _ 6    0    45   45  
+CHAIN _ _ 6    480  45   50  
+CHAIN _ _ 6    960  45   55  
+CHAIN _ _ 6    1440 45   60  
+SLCLW _ _ 7    0    45   5   
+SLCLW _ _ 7    480  45   10  
+SLCLW _ _ 7    960  45   15  
+SLCLW _ _ 7    1440 45   20  
+SLCLW _ _ 8    0    45   25  
+SLCLW _ _ 8    480  45   30  
+SLCLW _ _ 8    960  45   35  
+SLCLW _ _ 8    1440 45   40  
+SLCLW _ _ 9    0    45   45  
+SLCLW _ _ 9    480  45   50  
+SLCLW _ _ 9    960  45   55  
+SLCLW _ _ 9    1440 45   60  
+SLCCW _ _ 10   0    45   5   
+SLCCW _ _ 10   480  45   10  
+SLCCW _ _ 10   960  45   15  
+SLCCW _ _ 10   1440 45   20  
+SLCCW _ _ 11   0    45   25  
+SLCCW _ _ 11   480  45   30  
+SLCCW _ _ 11   960  45   35  
+SLCCW _ _ 11   1440 45   40  
+SLCCW _ _ 12   0    45   45  
+SLCCW _ _ 12   480  45   50  
+SLCCW _ _ 12   960  45   55  
+SLCCW _ _ 12   1440 45   60  
+SNFWD _ _ 13   0    45   5   
+SNFWD _ _ 13   480  45   10  
+SNFWD _ _ 13   960  45   15  
+SNFWD _ _ 13   1440 45   20  
+SNFWD _ _ 14   0    45   25  
+SNFWD _ _ 14   480  45   30  
+SNFWD _ _ 14   960  45   35  
+SNFWD _ _ 14   1440 45   40  
+SNFWD _ _ 15   0    45   45  
+SNFWD _ _ 15   480  45   50  
+SNFWD _ _ 15   960  45   55  
+SNFWD _ _ 15   1440 45   60  
+SNBWD _ _ 16   0    45   5   
+SNBWD _ _ 16   480  45   10  
+SNBWD _ _ 16   960  45   15  
+SNBWD _ _ 16   1440 45   20  
+SNBWD _ _ 17   0    45   25  
+SNBWD _ _ 17   480  45   30  
+SNBWD _ _ 17   960  45   35  
+SNBWD _ _ 17   1440 45   40  
+SNBWD _ _ 18   0    45   45  
+SNBWD _ _ 18   480  45   50  
+SNBWD _ _ 18   960  45   55  
+SNBWD _ _ 18   1440 45   60  
+HOLD  _ _ 19   0    45   5   
+|     V _ 19   240  45   5   
+HOLD  _ _ 19   480  45   10  
+|     V _ 19   720  45   10  
+HOLD  _ _ 19   960  45   15  
+|     V _ 19   1200 45   15  
+HOLD  _ _ 19   1440 45   20  
+|     V _ 19   1680 45   20  
+HOLD  _ _ 20   0    45   25  
+|     V _ 20   240  45   25  
+HOLD  _ _ 20   480  45   30  
+|     V _ 20   720  45   30  
+HOLD  _ _ 20   960  45   35  
+|     V _ 20   1200 45   35  
+HOLD  _ _ 20   1440 45   40  
+|     V _ 20   1680 45   40  
+HOLD  _ _ 21   0    45   45  
+|     V _ 21   240  45   45  
+HOLD  _ _ 21   480  45   50  
+|     V _ 21   720  45   50  
+HOLD  _ _ 21   960  45   55  
+|     V _ 21   1200 45   55  
+HOLD  _ _ 21   1440 45   60  
+|     V _ 21   1680 45   60  
+HOLD  _ _ 22   0    45   15  
+|     V _ 22   240  0    15  
+|     V _ 22   480  15   15  
+|     V _ 22   720  30   15  
+|     V _ 22   960  45   15  
+HOLD  _ _ 23   0    30   15  
+|     V _ 23   240  15   15  
+|     V _ 23   480  0    15  
+|     V _ 23   720  45   15  
+|     V _ 23   960  30   15  
+HOLD  _ _ 24   0    45   15  
+|     V _ 24   960  15   60  
+HOLD  _ _ 25   0    30   15  
+|     V _ 25   960  15   60  
+SYNC  _ _ 26   0    45   5   
+SYNC  _ _ 26   240  45   10  
+SYNC  _ _ 26   480  45   15  
+SYNC  _ _ 26   720  45   20  
+SYNC  _ _ 26   960  45   25  
+SYNC  _ _ 26   1200 45   30  
+SYNC  _ _ 26   1440 45   35  
+SYNC  _ _ 26   1680 45   40  
+SYNC  _ _ 27   0    45   45  
+SYNC  _ _ 27   240  45   50  
+SYNC  _ _ 27   480  45   55  
+SYNC  _ _ 27   720  45   60  
+TOUCH B _ 27   1440 30   30  
+TOUCH R _ 28   0    30   30  
+CHAIN B _ 28   480  30   30  
+CHAIN R _ 28   960  30   30  
+HOLD  B _ 28   1440 30   30  
+|     V _ 28   1680 30   30  
+HOLD  R _ 29   0    30   30  
+|     V _ 29   240  30   30  
+SLCLW B _ 29   480  30   30  
+SLCLW R _ 29   960  30   30  
+SLCCW B _ 29   1440 30   30  
+SLCCW R _ 30   0    30   30  
+SNFWD B _ 30   480  30   30  
+SNFWD R _ 30   960  30   30  
+SNBWD B _ 30   1440 30   30  
+SNBWD R _ 31   0    30   30  
+CHAIN _ _ 34   0    15   60  

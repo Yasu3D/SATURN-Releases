@@ -1,0 +1,89 @@
+# Generated with SaturnEdit v1.0.2.1
+@SAT_VERSION        3
+
+@ID                 SATf882f269-f2df-4187-9e77-51f1ce91ee97
+@TITLE              Effect Gallery
+@READING            ＥＦＦＥＣＴＧＡＬＬＥＲＹ
+@ARTIST             
+@BPM_MESSAGE        120
+
+@REVISION           
+@NOTES_DESIGNER     SATURN
+@DIFFICULTY         NORMAL
+@LEVEL              0.0
+@CLEAR              0.45
+
+@PREVIEW_BEGIN      0   0   
+@PREVIEW_END        4   0   
+@BACKGROUND         AUTO
+
+@JACKET             jacket.png
+@AUDIO              
+@VIDEO              
+@AUDIO_OFFSET       0.000000
+@VIDEO_OFFSET       0.000000
+
+@END                11  0   
+
+@TUTORIAL           FALSE
+@AUTO_READING       TRUE
+@AUTO_BPM_MSG       TRUE
+@AUTO_CLEAR         TRUE
+@AUTO_END           TRUE
+
+@BOOKMARKS
+
+@EVENTS
+TEMPO     0    0     120.000000
+METRE     0    0       4      4
+
+@LANE
+SHOW  X   0    0    15   60  
+
+@LAYER Main Layer
+SPEED     1    0       0.250000
+SPEED     2    0       2.000000
+SPEED     3    0      -0.100000
+SPEED     4    0       1.000000
+REVERSE   5    0   
+|         6    0   
+|         7    0   
+STOP      7    0   
+|         7    1440
+VISIBLE   8    1440       FALSE
+VISIBLE   8    1680        TRUE
+VISIBLE   9    0          FALSE
+VISIBLE   9    240         TRUE
+VISIBLE   9    480        FALSE
+VISIBLE   9    720         TRUE
+VISIBLE   9    960        FALSE
+VISIBLE   9    1200        TRUE
+VISIBLE   9    1440       FALSE
+VISIBLE   9    1680        TRUE
+
+TOUCH _ _ 1    0    30   30  
+TOUCH _ _ 1    480  30   30  
+TOUCH _ _ 1    960  30   30  
+TOUCH _ _ 1    1440 30   30  
+TOUCH _ _ 2    0    30   30  
+TOUCH _ _ 2    480  30   30  
+TOUCH _ _ 2    960  30   30  
+TOUCH _ _ 2    1440 30   30  
+TOUCH _ _ 3    0    30   30  
+TOUCH _ _ 3    480  30   30  
+TOUCH _ _ 3    960  30   30  
+TOUCH _ _ 3    1440 30   30  
+TOUCH _ _ 4    0    30   30  
+TOUCH _ _ 4    480  30   30  
+TOUCH _ _ 4    960  30   30  
+TOUCH _ _ 4    1440 30   30  
+TOUCH _ _ 6    480  30   30  
+TOUCH _ _ 6    960  30   30  
+TOUCH _ _ 6    1440 30   30  
+TOUCH _ _ 7    0    30   30  
+TOUCH _ _ 8    0    30   30  
+TOUCH _ _ 9    0    30   30  
+TOUCH _ _ 9    480  30   30  
+TOUCH _ _ 9    960  30   30  
+TOUCH _ _ 9    1440 30   30  
+TOUCH _ _ 10   0    30   30  

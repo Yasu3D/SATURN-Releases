@@ -1,0 +1,34 @@
+@SCT_VERSION  2
+@TYPE         NoteSound
+
+@ID    default_00
+@NAME  SATURN
+
+@AUTHOR       
+@DESCRIPTION  The default SATURN Note Sounds.
+@RARITY       0
+
+@ARTIST              DeBisco, yasu3d
+
+@HOLD_MARVELOUS_LOOP_BEGIN  3612.000000
+@HOLD_MARVELOUS_LOOP_END    5893.000000
+@HOLD_GOOD_LOOP_BEGIN       1847.000000
+@HOLD_GOOD_LOOP_END         4040.000000
+
+@CLICK            audio/click.wav
+@GUIDE            audio/guide.wav
+@TOUCH_MARVELOUS  audio/touch_marvelous.wav
+@TOUCH_GOOD       audio/touch_good.wav
+@SLIDE_MARVELOUS  audio/slide_marvelous.wav
+@SLIDE_GOOD       audio/slide_good.wav
+@SNAP_MARVELOUS   audio/slide_marvelous.wav
+@SNAP_GOOD        audio/slide_good.wav
+@HOLD_MARVELOUS   audio/touch_marvelous.wav
+@HOLD_GOOD        audio/touch_good.wav
+@HOLD             audio\hold_surface_marvelous.wav
+@RE_HOLD          audio\hold_surface_good.wav
+@CHAIN            audio/touch_marvelous.wav
+@BONUS_MARVELOUS  audio/bonus_marvelous.wav
+@BONUS_GREAT      audio/bonus_great.wav
+@R                audio/r.wav
+@DAMAGE           audio/damage.wav

@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_21
+@NAME  WINTER
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFCED8D5
+@COLOR_B  FF00C7C7
+@COLOR_C  FF7DEBC9
+@LED_A    FF919594
+@LED_B    FF3F8989
+@LED_C    FF90DAC1

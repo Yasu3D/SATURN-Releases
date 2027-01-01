@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_11
+@NAME  DARKNESS
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FF000000
+@COLOR_B  FF000000
+@COLOR_C  FF8C8C8C
+@LED_A    FF000000
+@LED_B    FF000000
+@LED_C    FF595959

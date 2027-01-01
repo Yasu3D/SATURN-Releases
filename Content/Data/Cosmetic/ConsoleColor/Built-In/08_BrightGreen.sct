@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_08
+@NAME  BRIGHT GREEN
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FF9AFF58
+@COLOR_B  FFC5FFAB
+@COLOR_C  FF89FF00
+@LED_A    FFACE079
+@LED_B    FFD4FFAE
+@LED_C    FFA9FF00

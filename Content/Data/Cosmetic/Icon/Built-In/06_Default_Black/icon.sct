@@ -1,0 +1,13 @@
+@SCT_VERSION  2
+@TYPE         Icon
+
+@ID    default_06
+@NAME  DEFAULT (BLACK)
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default Icon for SATURN.
+@RARITY       0
+
+@ARTIST          
+@IMAGE_PATH      icon.png
+@ENABLE_SHADING  TRUE

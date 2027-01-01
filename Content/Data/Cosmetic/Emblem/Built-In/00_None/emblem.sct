@@ -1,0 +1,12 @@
+@SCT_VERSION    1
+@TYPE           Emblem
+
+@ID             default_00
+@NAME           NONE
+
+@AUTHOR         yasu3d
+@DESCRIPTION    A default Emblem for SATURN.
+@RARITY         0
+
+@ARTIST         
+@IMAGE          emblem.png

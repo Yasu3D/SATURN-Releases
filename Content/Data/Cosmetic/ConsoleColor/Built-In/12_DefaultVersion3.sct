@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_12
+@NAME  DEFAULT (VER. 3)
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FF48A4FF
+@COLOR_B  FF8535B5
+@COLOR_C  FFFF48CD
+@LED_A    FF447695
+@LED_B    FF8535B5
+@LED_C    FF954485

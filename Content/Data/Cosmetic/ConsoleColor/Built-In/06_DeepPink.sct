@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_06
+@NAME  DEEP PINK
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FFFF5FC3
+@COLOR_B  FFEE0078
+@COLOR_C  FFFFC7D2
+@LED_A    FFB4548D
+@LED_B    FFA8566F
+@LED_C    FF95757B

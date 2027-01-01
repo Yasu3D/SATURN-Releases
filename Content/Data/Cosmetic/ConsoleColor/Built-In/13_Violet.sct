@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_13
+@NAME  VIOLET
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FF4F0089
+@COLOR_B  FFAB6CFF
+@COLOR_C  FFC3B1E8
+@LED_A    FF4F0089
+@LED_B    FFAB6CFF
+@LED_C    FFC3B1E8

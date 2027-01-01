@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_15
+@NAME  FLOWER
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FF9CE400
+@COLOR_B  FFE05FFF
+@COLOR_C  FFFF1583
+@LED_A    FFAFE400
+@LED_B    FFAD00CA
+@LED_C    FFFF209E

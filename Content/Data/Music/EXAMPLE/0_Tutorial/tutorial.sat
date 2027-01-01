@@ -1,0 +1,180 @@
+# Generated with SaturnEdit v1.0.3.1
+@SAT_VERSION        3
+
+@ID                 tutorial
+@TITLE              チュートリアル | TUTORIAL
+@READING            ちゅとりあるＴＵＴＯＲＩＡＬ
+@ARTIST             sega73
+@BPM_MESSAGE        130
+
+@GENRE              
+@VERSION            
+
+@REVISION           
+@NOTES_DESIGNER     SATURN
+@DIFFICULTY         NORMAL
+@LEVEL              1.0
+@CLEAR              0.45
+
+@PREVIEW_BEGIN      0   0   
+@PREVIEW_END        4   0   
+@BACKGROUND         AUTO
+
+@JACKET             jacket.png
+@AUDIO              tutorial.wav
+@VIDEO              
+@AUDIO_OFFSET       0.000000
+@VIDEO_OFFSET       0.000000
+
+@END                118 0   
+
+@TUTORIAL           TRUE
+@AUTO_READING       TRUE
+@AUTO_BPM_MSG       TRUE
+@AUTO_CLEAR         TRUE
+@AUTO_END           FALSE
+
+@BOOKMARKS
+
+@EVENTS
+TEMPO     0    0     130.000000
+METRE     0    0       4      4
+TUTORIAL  2    0    textbox_show:tutorial_greet
+TUTORIAL  2    0    navigator_show
+TUTORIAL  2    0    skip_show
+TUTORIAL  7    0    info_console_show
+TUTORIAL  7    0    textbox_show:tutorial_console
+TUTORIAL  12   960  textbox_show:tutorial_note
+TUTORIAL  12   960  info_console_hide
+TUTORIAL  14   0    textbox_show:tutorial_note_touch_1
+TUTORIAL  14   0    example_touch_show
+TUTORIAL  14   0    info_lane_show
+TUTORIAL  18   0    info_lane_hide
+TUTORIAL  18   0    textbox_show:tutorial_note_touch_2
+TUTORIAL  21   0    textbox_show:tutorial_note_touch_player_turn
+TUTORIAL  23   0    example_touch_hide
+TUTORIAL  23   0    navigator_hide
+TUTORIAL  23   0    textbox_hide
+TUTORIAL  27   0    navigator_show
+TUTORIAL  27   0    textbox_show:tutorial_note_touch_judge
+TUTORIAL  30   0    example_hold_show
+TUTORIAL  30   0    textbox_show:tutorial_note_hold_1
+TUTORIAL  35   0    textbox_show:tutorial_note_hold_2
+TUTORIAL  38   960  textbox_show:tutorial_note_hold_player_turn
+TUTORIAL  40   0    example_hold_hide
+TUTORIAL  40   0    textbox_hide
+TUTORIAL  40   0    navigator_hide
+TUTORIAL  46   0    navigator_show
+TUTORIAL  46   0    textbox_show:tutorial_note_hold_judge
+TUTORIAL  48   0    example_chain_show
+TUTORIAL  48   0    textbox_show:tutorial_note_chain_1
+TUTORIAL  51   0    textbox_show:tutorial_note_chain_2
+TUTORIAL  56   0    textbox_show:tutorial_note_chain_player_turn
+TUTORIAL  60   0    example_chain_hide
+TUTORIAL  60   0    navigator_hide
+TUTORIAL  60   0    textbox_hide
+TUTORIAL  65   0    navigator_show
+TUTORIAL  65   0    textbox_show:tutorial_note_chain_judge
+TUTORIAL  67   0    textbox_show:tutorial_note_slide_snap
+TUTORIAL  71   0    example_slide_show
+TUTORIAL  71   0    textbox_show:tutorial_note_slide_snap_1
+TUTORIAL  75   0    textbox_show:tutorial_note_slide_snap_2
+TUTORIAL  80   1680 example_slide_hide
+TUTORIAL  81   0    example_snap_show
+TUTORIAL  81   0    textbox_show:tutorial_note_slide_snap_3
+TUTORIAL  84   0    textbox_show:tutorial_note_slide_snap_4
+TUTORIAL  89   0    textbox_show:tutorial_note_slide_snap_player_turn
+TUTORIAL  90   0    textbox_hide
+TUTORIAL  90   0    example_snap_hide
+TUTORIAL  90   0    navigator_hide
+TUTORIAL  98   0    navigator_show
+TUTORIAL  98   0    textbox_show:tutorial_note_slide_snap_judge
+TUTORIAL  101  960  info_clear_show_gauge
+TUTORIAL  101  960  textbox_show:tutorial_clear_gauge
+TUTORIAL  106  0    textbox_show:tutorial_clear_threshold
+TUTORIAL  106  0    info_clear_show_threshold
+TUTORIAL  109  0    textbox_show:tutorial_clear_nofail
+TUTORIAL  113  0    skip_hide
+TUTORIAL  113  0    info_clear_hide
+TUTORIAL  113  0    textbox_show:tutorial_goodbye
+TUTORIAL  117  0    textbox_hide
+TUTORIAL  117  0    navigator_hide
+
+@LANE
+SHOW  <   14   0    45   60  
+HIDE  O   21   0    50   50  
+
+@LAYER Main Layer
+TOUCH _ A 17   0    40   10  
+TOUCH _ A 18   0    40   10  
+TOUCH _ A 19   0    40   10  
+TOUCH _ A 20   0    40   10  
+TOUCH _ _ 24   0    40   5   
+TOUCH _ _ 25   0    45   5   
+TOUCH _ _ 26   0    40   10  
+HOLD  _ A 31   0    40   5   
+|     V _ 32   0    40   5   
+HOLD  _ A 35   0    40   5   
+|     V _ 36   0    45   5   
+|     V _ 37   0    40   5   
+HOLD  _ _ 41   0    40   5   
+|     V _ 42   0    40   5   
+HOLD  _ _ 43   0    40   5   
+|     V _ 44   0    45   5   
+|     V _ 45   0    40   5   
+CHAIN _ A 52   0    45   5   
+CHAIN _ A 52   240  45   5   
+CHAIN _ A 52   480  45   5   
+CHAIN _ A 52   720  45   5   
+CHAIN _ A 52   960  45   5   
+CHAIN _ A 52   1200 45   5   
+CHAIN _ A 52   1440 45   5   
+CHAIN _ A 52   1680 45   5   
+CHAIN _ A 53   0    45   5   
+CHAIN _ A 54   0    40   5   
+CHAIN _ A 54   240  40   5   
+CHAIN _ A 54   480  41   5   
+CHAIN _ A 54   720  41   5   
+CHAIN _ A 54   960  42   5   
+CHAIN _ A 54   1200 42   5   
+CHAIN _ A 54   1440 43   5   
+CHAIN _ A 54   1680 43   5   
+CHAIN _ A 55   0    44   5   
+CHAIN _ _ 61   0    45   5   
+CHAIN _ _ 61   240  45   5   
+CHAIN _ _ 61   480  45   5   
+CHAIN _ _ 61   720  45   5   
+CHAIN _ _ 61   960  45   5   
+CHAIN _ _ 61   1200 45   5   
+CHAIN _ _ 61   1440 45   5   
+CHAIN _ _ 61   1680 45   5   
+CHAIN _ _ 62   0    45   5   
+CHAIN _ _ 63   0    40   5   
+CHAIN _ _ 63   240  40   5   
+CHAIN _ _ 63   480  41   5   
+CHAIN _ _ 63   720  41   5   
+CHAIN _ _ 63   960  42   5   
+CHAIN _ _ 63   1200 42   5   
+CHAIN _ _ 63   1440 43   5   
+CHAIN _ _ 63   1680 43   5   
+CHAIN _ _ 64   0    44   5   
+SLCCW _ A 72   0    40   10  
+SLCCW _ A 73   0    40   10  
+SLCCW _ A 74   0    40   10  
+SLCLW _ A 76   0    40   10  
+SLCLW _ A 77   0    40   10  
+SLCLW _ A 78   0    40   10  
+SNBWD _ A 82   0    40   10  
+SNBWD _ A 83   0    40   10  
+SNBWD _ A 84   0    40   10  
+SNFWD _ A 85   0    40   10  
+SNFWD _ A 86   0    40   10  
+SNFWD _ A 87   0    40   10  
+SLCCW _ _ 91   0    44   6   
+SLCCW _ _ 92   0    44   6   
+SLCLW _ _ 93   0    40   6   
+SLCLW _ _ 94   0    40   6   
+SNBWD _ _ 95   0    40   10  
+SNBWD _ _ 96   0    40   10  
+SNFWD _ _ 97   0    40   10  
+SNFWD _ _ 98   0    40   10  

@@ -1,0 +1,16 @@
+@SCT_VERSION  2
+@TYPE         ConsoleColor
+
+@ID    default_22
+@NAME  SUMMER
+
+@AUTHOR       yasu3d
+@DESCRIPTION  A default SATURN color scheme.
+@RARITY       0
+
+@COLOR_A  FF00E9FF
+@COLOR_B  FFFF7C00
+@COLOR_C  FFFE3D7C
+@LED_A    FF72A8B2
+@LED_B    FFE98554
+@LED_C    FFFF819F
