@@ -932,6 +932,7 @@
     error_title         An Error has occurred.
     error_input_hint    Press the <color=#FF0000>TEST</color> button to close the game.
     error_message_0000  #0000:An unknown Error occurred.\nPlease see the manual for details.
+    error_message_1000  #1000:Conflicting Content IDs were found.\nPlease see the manual for details.
     error_message_1001  #1001:No Music Data was found.\nPlease see the manual for details.
     error_message_1002  #1002:No Title Data was found.\nPlease see the manual for details.
     error_message_1003  #1003:No Icon Data was found.\nPlease see the manual for details.
